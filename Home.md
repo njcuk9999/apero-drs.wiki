@@ -15,16 +15,16 @@
 
 # User manual
 
-- [User manual page](https://github.com/njcuk9999/spirou_py3/documentation/User_guide_spirou_drs.pdf)
+- [User manual page](./documentation/User_guide_spirou_drs.pdf "User manual page")
 
 ## Download here:
 
-- [User manual download](https://github.com/njcuk9999/spirou_py3/raw/master/documentation/User_guide_spirou_drs.pdf)
+- [User manual download](https://github.com/njcuk9999/spirou_py3/raw/master/documentation/User_guide_spirou_drs.pdf "User manual pdf download")
 
 # Developer manual
 
-- [Dev manual page](https://github.com/njcuk9999/spirou_py3/documentation/Dev_guide_spirou_drs.pdf)
+- [Dev manual page](./documentation/Dev_guide_spirou_drs.pdf "Developer manual page")
 
 ## Download here: 
 
-- [Dev manual download](https://github.com/njcuk9999/spirou_py3/raw/master/documentation/Dev_guide_spirou_drs.pdf)
+- [Dev manual download](https://github.com/njcuk9999/spirou_py3/raw/master/documentation/Dev_guide_spirou_drs.pdf "Developer manual pdf download")
