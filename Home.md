@@ -5,7 +5,7 @@
 
 # Most recent released version:
 
-- ![version 0.1.003 (alpha pre-release)](https://github.com/njcuk9999/spirou_py3/releases/tag/v0.1.003) 
+- [version 0.1.003 (alpha pre-release)](https://github.com/njcuk9999/spirou_py3/releases/tag/v0.1.003) 
 
 
 # Test data:
@@ -15,16 +15,16 @@
 
 # User manual
 
-![User manual page](https://github.com/njcuk9999/spirou_py3/documentation/User_guide_spirou_drs.pdf)
+- [User manual page](https://github.com/njcuk9999/spirou_py3/documentation/User_guide_spirou_drs.pdf)
 
 ## Download here:
 
-![User manual download](https://github.com/njcuk9999/spirou_py3/raw/master/documentation/User_guide_spirou_drs.pdf)
+- [User manual download](https://github.com/njcuk9999/spirou_py3/raw/master/documentation/User_guide_spirou_drs.pdf)
 
 # Developer manual
 
-![Dev manual page](https://github.com/njcuk9999/spirou_py3/documentation/Dev_guide_spirou_drs.pdf)
+- [Dev manual page](https://github.com/njcuk9999/spirou_py3/documentation/Dev_guide_spirou_drs.pdf)
 
 ## Download here: 
 
-![Dev manual download](https://github.com/njcuk9999/spirou_py3/raw/master/documentation/Dev_guide_spirou_drs.pdf)
+- [Dev manual download](https://github.com/njcuk9999/spirou_py3/raw/master/documentation/Dev_guide_spirou_drs.pdf)
