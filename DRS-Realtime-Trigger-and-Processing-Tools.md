@@ -14,3 +14,6 @@ Do we want to do the pre calibrations separate from the post? Or double up on ea
 ## Calibrations
 
 Will need to run twice per night (calibrations at start and end of night).
+
+#TODO
+Add table with DPRTYPE rules based on Claire's excel sheet
