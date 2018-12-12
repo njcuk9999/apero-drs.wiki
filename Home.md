@@ -1,7 +1,7 @@
 # SPIRou DRS wiki
 
 ### Guides to use
-- [Guide to using telluric recipes]()
+- [Guide to using telluric recipes](https://github.com/njcuk9999/spirou_py3/wiki/Guide-to-using-telluric-recipes)
 
 ### Other
 
