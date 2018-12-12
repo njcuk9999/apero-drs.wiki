@@ -5,6 +5,8 @@
 
 ### Test data:
 - [Test Data Sept 2018](http://genesis.astro.umontreal.ca/neil/data/TestDataSept2018.tar.gz)
+- [Most recent CalibDB](http://genesis.astro.umontreal.ca/neil/data/tars/calibDB_2018_12_05.tar.gz)
+- [Most recent TelluDB](http://genesis.astro.umontreal.ca/neil/data/tars/telluDB_2018-12-03.tar.gz)
 
 ### Manuals (out of date)
 - [User manual page](./documentation/User_guide_spirou_drs.pdf "User manual page")
