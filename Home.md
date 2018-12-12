@@ -4,7 +4,7 @@
 - [version 0.4.005 (alpha pre-release)](https://github.com/njcuk9999/spirou_py3/releases/tag/v0.4.005) 
 
 ### Test data:
-- [version 0.1.003](http://genesis.astro.umontreal.ca/neil/)
+- [Test Data Sept 2018](http://genesis.astro.umontreal.ca/neil/data/TestDataSept2018.tar.gz)
 
 ### Manuals (out of date)
 - [User manual page](./documentation/User_guide_spirou_drs.pdf "User manual page")
