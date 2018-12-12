@@ -15,7 +15,7 @@
 - [User manual page](./documentation/User_guide_spirou_drs.pdf "User manual page")
 - [Dev manual page](./documentation/Dev_guide_spirou_drs.pdf "Developer manual page")
 
-### Guides to use
+### DRS Guides
 - [Guide to using telluric recipes](https://github.com/njcuk9999/spirou_py3/wiki/Guide-to-using-telluric-recipes)
 
 ### Other
