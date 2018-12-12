@@ -5,8 +5,11 @@
 
 ### Test data:
 - [Test Data Sept 2018](http://genesis.astro.umontreal.ca/neil/data/TestDataSept2018.tar.gz)
+    - TEST1, TEST2, TEST3, TEST4 for use with Cal_Test.run, Tellu_Test.run and Pol_Test.run
 - [Most recent CalibDB](http://genesis.astro.umontreal.ca/neil/data/tars/calibDB_2018_12_05.tar.gz)
+    - Per night calibrations 2018-12-03 (TC2, TC3, TC4)
 - [Most recent TelluDB](http://genesis.astro.umontreal.ca/neil/data/tars/telluDB_2018-12-03.tar.gz)
+    - Per night calibrations 2018-12-03 (TC2, TC3, TC4)
 
 ### Manuals (out of date)
 - [User manual page](./documentation/User_guide_spirou_drs.pdf "User manual page")
