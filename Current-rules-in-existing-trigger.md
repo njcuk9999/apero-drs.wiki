@@ -3,11 +3,12 @@ Each file that comes in is pre-processed first using cal_preprocess.
 ## Processing Exposures
 Each OBJECT file is extracted using cal_extract_RAW.
 ### Telluric standards
-1. obj_mk_tellu is run on the object
+1. obj_mk_tellu is run on the object (AB)
 ### Other objects
-1. obj_fit_tellu is run on the object
-2. cal_CCF_E2DS is run on the object
-3. Database is updated with extracted values if trigger is in realtime mode.
+1. obj_fit_tellu is run on the object (AB)
+2. cal_CCF_E2DS_FP is run on the object (AB, telluric corrected)
+3. cal_CCF_E2DS is run on the object (AB, telluric corrected)
+4. Database is updated with extracted values (AB) if trigger is in realtime mode.
 
 ## Processing Sequences
 When a sequence is completed (based on NEXP/CMPLTEXP), the following steps are taken for each exposure type:
