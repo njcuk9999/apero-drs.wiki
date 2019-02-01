@@ -11,7 +11,7 @@
 
 ### Most recent released version:
 - [version 0.4.005 (alpha pre-release)](https://github.com/njcuk9999/spirou_py3/releases/tag/v0.4.005) 
-- master version: 0.4.018
+- master version: [0.4.018](https://github.com/njcuk9999/spirou_py3.git)
 
 ### Test data:
 - [Test Data Sept 2018](http://genesis.astro.umontreal.ca/neil/data/TestDataSept2018.tar.gz)
