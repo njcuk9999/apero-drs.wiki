@@ -1,7 +1,17 @@
 # SPIRou DRS wiki
 
+### Contents
+
+1) [Most recent released version](https://github.com/njcuk9999/spirou_py3/wiki#most-recent-released-version)
+2) [Test data downloads](https://github.com/njcuk9999/spirou_py3/wiki#test-data)
+3) [Manuals](https://github.com/njcuk9999/spirou_py3/wiki#manuals-out-of-date)
+4) [DRS Guides](https://github.com/njcuk9999/spirou_py3/wiki#drs-guides)
+5) [Pycharm/Github Guides](https://github.com/njcuk9999/spirou_py3/wiki#pycharmgithub-guides)
+6) [Other](https://github.com/njcuk9999/spirou_py3/wiki#other)
+
 ### Most recent released version:
 - [version 0.4.005 (alpha pre-release)](https://github.com/njcuk9999/spirou_py3/releases/tag/v0.4.005) 
+- master version: 0.4.018
 
 ### Test data:
 - [Test Data Sept 2018](http://genesis.astro.umontreal.ca/neil/data/TestDataSept2018.tar.gz)
