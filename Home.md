@@ -18,6 +18,9 @@
 ### DRS Guides
 - [Guide to using telluric recipes](https://github.com/njcuk9999/spirou_py3/wiki/Guide-to-using-telluric-recipes)
 
+### Pycharm/Github Guides
+- [How to update branch to master in pycharm](https://github.com/njcuk9999/spirou_py3/wiki/Pycharm-git-update)
+
 ### Other
 - [DRS Realtime Trigger and Processing Tools](https://github.com/njcuk9999/spirou_py3/wiki/DRS-Realtime-Trigger-and-Processing-Tools)
 
