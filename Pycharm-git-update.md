@@ -2,15 +2,15 @@
 
 ## Contents
 
-(1 - Introduction)[#introduction]
-(2 - Quick steps (assuming no conflicts))[]
-(3 - Conflicts)[#conflicts]
+1) [Introduction](#introduction)
+2) [Step by step guide](https://github.com/njcuk9999/spirou_py3/wiki/Pycharm-git-update#quick-steps-assuming-no-conflicts)
+3) [Conflicts](#conflicts)
 
 ## Introduction
 
 This assumes you have pycharm installed and have downloaded the DRS and it is connected to git.
 
-## Quick steps (assuming no conflicts)
+## Step by step guide (assuming no conflicts)
 
 I'll use the `dev` branch as an example throughout
 
