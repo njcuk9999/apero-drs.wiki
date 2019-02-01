@@ -1,5 +1,11 @@
 # Guide on using PyCharm to update/merge with master
 
+## Contents
+
+(1 - Introduction)[#introduction]
+(2 - Quick steps (assuming no conflicts))[]
+(3 - Conflicts)[#conflicts]
+
 ## Introduction
 
 This assumes you have pycharm installed and have downloaded the DRS and it is connected to git.
@@ -14,7 +20,7 @@ I'll use the `dev` branch as an example throughout
 git checkout dev
 ```
 
-PICTURE HERE
+[[https://github.com/njcuk9999/spirou_py3/blob/master/INTROOT/documentation/wiki/pycharm-git-update-1.png]]
 
 ### 2) Make sure all changes are committed to github (i.e. commit and push)
 - In command line this is the same as:
@@ -23,7 +29,7 @@ git commit -m "This is my change"
 git push origin dev
 ```
 
-PICTURE HERE
+[[https://github.com/njcuk9999/spirou_py3/blob/master/INTROOT/documentation/wiki/pycharm-git-update-2.png]]
 
 ### 3) `Checkout` master branch
 - In command line this is the same as:
@@ -31,7 +37,8 @@ PICTURE HERE
 git checkout master
 ```
 
-PICTURE HERE
+[[https://github.com/njcuk9999/spirou_py3/blob/master/INTROOT/documentation/wiki/pycharm-git-update-3.png]]
+[[https://github.com/njcuk9999/spirou_py3/blob/master/INTROOT/documentation/wiki/pycharm-git-update-3b.png]]
 
 ### 4) update master branch from github
 - In command line this is the same as:
@@ -39,7 +46,8 @@ PICTURE HERE
 git pull origin master
 ```
 
-PICTURE HERE
+[[https://github.com/njcuk9999/spirou_py3/blob/master/INTROOT/documentation/wiki/pycharm-git-update-4.png]]
+[[https://github.com/njcuk9999/spirou_py3/blob/master/INTROOT/documentation/wiki/pycharm-git-update-4b.png]]
 
 ### 5) check out your branch
 - same as step (1)
@@ -47,7 +55,7 @@ PICTURE HERE
 ### 6) Merge "master" into current
 - This is where any conflict will have to be dealt with (but PyCharm makes this easy -- see below)
 
-PICTURE HERE
+[[https://github.com/njcuk9999/spirou_py3/blob/master/INTROOT/documentation/wiki/pycharm-git-update-6.png]]
 
 ### 7) Make sure all changes are commited to github
 - In command line this is the same as:
@@ -63,6 +71,7 @@ In step 6 if there were conflicts a window will pop up `Files Merged with Confli
 
 Here is some good information about resolving conflicts in pycharm: https://www.jetbrains.com/help/pycharm/resolving-conflicts.html
 
-PICTURE
+[[https://github.com/njcuk9999/spirou_py3/blob/master/INTROOT/documentation/wiki/pycharm-git-update-conflict1.png]]
+[[https://github.com/njcuk9999/spirou_py3/blob/master/INTROOT/documentation/wiki/pycharm-git-update-conflict2.png]]
 
 
