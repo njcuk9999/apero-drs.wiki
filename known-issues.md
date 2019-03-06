@@ -87,7 +87,7 @@ If there are issues related to this please link to them (or at least write the i
 - Need to use recon files in CCF code (to add/modify mask in regions with large transmission)
 - Need to add wmeanref for AB and C fibers to the header
 - Check and improve QC
-- How should `cal_CCF_E2DS_FP_spirou.py` handle the wave solution (Issue [#530](https://github.com/njcuk9999/spirou_py3/issues/530)
+- How should `cal_CCF_E2DS_FP_spirou.py` handle the wave solution (Issue [#530](https://github.com/njcuk9999/spirou_py3/issues/530))
 
 #### Template matching
 - No code in DRS currently
