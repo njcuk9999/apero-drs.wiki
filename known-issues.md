@@ -77,6 +77,7 @@ If there are issues related to this please link to them (or at least write the i
 - Need to make `obj_mk_tellu_db` parallisable (same with fit_tellu version)
 - Need to add `Tau Water` and `Tau Rest` calculate + to header
 - Need to fit OH/O2 emission lines
+- Problem with number of tellurics getting past QC (`mk_tellu` or `mk_obj_template`?)
 
 ***
 
