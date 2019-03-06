@@ -1,0 +1,91 @@
+# Known Issues with the DRS
+
+These are issues that are known (or that need looking into) and fixing.
+Please feel free to add into the appropriate section.
+If there are issues related to this please link to them (or at least write the issue number)
+
+> How to add an Issue with a link:
+> ```
+> Issue [#999](https://github.com/njcuk9999/spirou_py3/issues/999)
+> ```
+
+## Raw image
+
+- HC Saturated lines bleed horizontally and vertical - how does this affect products using the `HCONE_HCONE` files
+
+## Preprocessing
+- How do faint images deal with the corruption checks?
+
+## Dark
+- Do we need to treat DARKS in P4 and P5 differently?
+- Check and improve QC
+
+## Badpixel
+- Check and improve QC
+
+## Localisation
+- Problem with identifying extra (erroneous) orders --> solution to median filter image?
+- Check and improve QC
+
+## Shape
+- Need QC for shape file (currently None)
+
+## Flat/Blaze
+- Check and improve QC
+
+## Wave soltuion
+- Need to implement Etiennes new wave method
+- Need to compare wave solution methods (Etienne has a code for this?)
+- Check and improve QC
+
+## Extraction
+- Check and improve QC
+
+### BERV
+- Need a back up when BERV fails for online mode
+- Need a way to make BERV parallisable (or wait) when two running at once
+
+## Tellurics
+- Need to write wrapper for `obj_fit_tellu`+`obj_mk_obj_template`+`obj_fit_tellu` (similar to `obj_mk_tellu_db` or part of it)
+- Need to make `obj_mk_tellu_db` parallisable (same with fit_tellu version)
+- Need to add `Tau Water` and `Tau Rest` calculate + to header
+
+## RV calculation
+
+### CCF
+- Need to use recon files in CCF code (to add/modify mask in regions with large transmission)
+- Need to add wmeanref for AB and C fibers to the header
+- Check and improve QC
+
+### Template matching
+- No code in DRS currently
+
+## DRS
+
+### General
+- Overhaul of input system (in progress) --> INTROOT2
+- Overhaul of error system (in progress) --> INTROOT2
+- Generalization for other instruments (in progress) --> INTROOT2
+- Make sure all input files are recorded in header
+- Need to add fiber to header for all outputs that are for a specific fiber
+- Need user setup script (in progress) --> INTROOT2
+- Need dev setup script for new instrument (in progress) --> INTROOT2
+
+### New recipes
+- Need an overall polarisation recipe (i.e. `extract --> telluric correct --> polar --> CCF`)
+- Need an overall spectra recipe (i.e. `extract --> telluric correct --> CCF`)
+
+### Quality control
+- Need to look over all QC for all recipes
+- Add standard QC outputs to headers (i.e. `QC1VAL`, `QC1LIM`, `QC2VAL`, `QC2LIM`)  
+
+### Plotting
+- Overhaul is needed of the plotting module (Issues [#546](https://github.com/njcuk9999/spirou_py3/issues/546), [#548](https://github.com/njcuk9999/spirou_py3/issues/548), [#549](https://github.com/njcuk9999/spirou_py3/issues/549))
+
+### Files
+- Generic read/write function (able to take 1D,2D or 3D image)
+- BinTable and Image fits types into extensions
+- main header must have info on what is in these extensions
+
+### Visualization
+- Need a proper visualization tool (command-line and GUI)
