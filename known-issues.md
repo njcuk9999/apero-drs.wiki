@@ -28,8 +28,9 @@ If there are issues related to this please link to them (or at least write the i
 
 ***
 
-## Badpixel
+## Badpixel/background correction
 - Check and improve QC
+- Negative pixels are set to zero after background correction - the affect of this needs exploring
 
 ***
 
@@ -67,12 +68,14 @@ If there are issues related to this please link to them (or at least write the i
 ***
 
 ### BERV
-- Need a back up when BERV fails for online mode
+- Need a back up when BERV fails for online mode (Issue [#545](https://github.com/njcuk9999/spirou_py3/issues/545))
 - Need a way to make BERV parallisable (or wait) when two running at once
 
 ***
 
 ## Tellurics
+- Need to understand how many telluric PCA components to use (currently 5 but what happens when we use 20, 50)
+- Need to understand how-many new tellurics warrant an update of the telluric database
 - Need to write wrapper for `obj_fit_tellu`+`obj_mk_obj_template`+`obj_fit_tellu` (similar to `obj_mk_tellu_db` or part of it)
 - Need to make `obj_mk_tellu_db` parallisable (same with fit_tellu version)
 - Need to add `Tau Water` and `Tau Rest` calculate + to header
@@ -113,7 +116,7 @@ If there are issues related to this please link to them (or at least write the i
 
 #### Quality control
 - Need to look over all QC for all recipes
-- Add standard QC outputs to headers (i.e. `QC1VAL`, `QC1LIM`, `QC2VAL`, `QC2LIM`)  
+- Add standard QC outputs to headers (i.e. `QC1VAL`, `QC1LIM`, `QC2VAL`, `QC2LIM`) - Issue [#539](https://github.com/njcuk9999/spirou_py3/issues/539)
 
 #### Plotting
 - Overhaul is needed of the plotting module (Issues [#546](https://github.com/njcuk9999/spirou_py3/issues/546), [#548](https://github.com/njcuk9999/spirou_py3/issues/548), [#549](https://github.com/njcuk9999/spirou_py3/issues/549))
