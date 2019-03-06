@@ -76,6 +76,7 @@ If there are issues related to this please link to them (or at least write the i
 - Need to write wrapper for `obj_fit_tellu`+`obj_mk_obj_template`+`obj_fit_tellu` (similar to `obj_mk_tellu_db` or part of it)
 - Need to make `obj_mk_tellu_db` parallisable (same with fit_tellu version)
 - Need to add `Tau Water` and `Tau Rest` calculate + to header
+- Need to fit OH/O2 emission lines
 
 ***
 
