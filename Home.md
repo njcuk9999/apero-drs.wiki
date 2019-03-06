@@ -4,10 +4,11 @@
 
 1) [Most recent released version](https://github.com/njcuk9999/spirou_py3/wiki#most-recent-released-version)
 2) [Test data downloads](https://github.com/njcuk9999/spirou_py3/wiki#test-data)
-3) [Manuals](https://github.com/njcuk9999/spirou_py3/wiki#manuals-out-of-date)
-4) [DRS Guides](https://github.com/njcuk9999/spirou_py3/wiki#drs-guides)
-5) [Pycharm/Github Guides](https://github.com/njcuk9999/spirou_py3/wiki#pycharmgithub-guides)
-6) [Other](https://github.com/njcuk9999/spirou_py3/wiki#other)
+3) [Todo lists](https://github.com/njcuk9999/spirou_py3/wiki#todo-lists)
+4) [Manuals](https://github.com/njcuk9999/spirou_py3/wiki#manuals-out-of-date)
+5) [DRS Guides](https://github.com/njcuk9999/spirou_py3/wiki#drs-guides)
+6) [Pycharm/Github Guides](https://github.com/njcuk9999/spirou_py3/wiki#pycharmgithub-guides)
+7) [Other](https://github.com/njcuk9999/spirou_py3/wiki#other)
 
 ### Most recent released version:
 - [version 0.4.005 (alpha pre-release)](https://github.com/njcuk9999/spirou_py3/releases/tag/v0.4.005) 
@@ -20,6 +21,10 @@
     - Per night calibrations 2018-12-03 (TC2, TC3, TC4)
 - [Most recent TelluDB](http://genesis.astro.umontreal.ca/neil/data/tars/telluDB_2018-12-03.tar.gz)
     - Per night calibrations 2018-12-03 (TC2, TC3, TC4)
+
+
+### Todo lists
+- [Known Issues](https://github.com/njcuk9999/spirou_py3/wiki/known-issues)
 
 ### Manuals (out of date)
 - [User manual page](./documentation/User_guide_spirou_drs.pdf "User manual page")
@@ -35,6 +40,4 @@
 - [DRS Realtime Trigger and Processing Tools](https://github.com/njcuk9999/spirou_py3/wiki/DRS-Realtime-Trigger-and-Processing-Tools)
 
 
-### Todo lists
-- [Known Issues that need fixing](https://github.com/njcuk9999/spirou_py3/wiki/known-issues)
 
