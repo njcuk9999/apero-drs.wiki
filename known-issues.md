@@ -41,6 +41,7 @@ If there are issues related to this please link to them (or at least write the i
 
 ## Shape
 - Need QC for shape file (currently None)
+- Shape occasionally failing [#540](https://github.com/njcuk9999/spirou_py3/issues/999)
 
 ***
 
@@ -53,10 +54,14 @@ If there are issues related to this please link to them (or at least write the i
 - Need to implement Etiennes new wave method
 - Need to compare wave solution methods (Etienne has a code for this?)
 - Check and improve QC
+- `ic_littrow_ordeR_init` has no effect? (Issue [#503](https://github.com/njcuk9999/spirou_py3/issues/503))
+- cal_HC triplet fit seems to ignore first and last order (Issue [#502](https://github.com/njcuk9999/spirou_py3/issues/502))
+- DRIFTPEAK on HC files should ignore saturated lines (Issue [#474](https://github.com/njcuk9999/spirou_py3/issues/474))
 
 ***
 
 ## Extraction
+- Production of `E2DS` and `E2DSFF` do we need both? (Issue [#416](https://github.com/njcuk9999/spirou_py3/issues/416))
 - Check and improve QC
 
 ***
@@ -77,9 +82,11 @@ If there are issues related to this please link to them (or at least write the i
 ## RV calculation
 
 #### CCF
+- RVC should not be corrected with OBJ_DARK in `cal_CCF_E2DS_FP_spirou.py`
 - Need to use recon files in CCF code (to add/modify mask in regions with large transmission)
 - Need to add wmeanref for AB and C fibers to the header
 - Check and improve QC
+- How should `cal_CCF_E2DS_FP_spirou.py` handle the wave solution (Issue [#530](https://github.com/njcuk9999/spirou_py3/issues/530)
 
 #### Template matching
 - No code in DRS currently
@@ -116,3 +123,6 @@ If there are issues related to this please link to them (or at least write the i
 
 #### Visualization
 - Need a proper visualization tool (command-line and GUI)
+
+#### Optimization
+- Use of `cython` or `numba` or `numexpr` to speed up some algorithms? 
