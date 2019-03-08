@@ -64,6 +64,7 @@ If there are issues related to this please link to them (or at least write the i
 ## Extraction
 - Production of `E2DS` and `E2DSFF` do we need both? (Issue [#416](https://github.com/njcuk9999/spirou_py3/issues/416))
 - Check and improve QC
+- uncertainties are not calculated / propagated
 
 ***
 
@@ -73,6 +74,7 @@ If there are issues related to this please link to them (or at least write the i
     - ~~Error when running in parallel using gdbm (some OS/python distributions only)~~
 - ~~Need a way to make BERV parallisable (or wait) when two running at once~~
 - ~~ add observation hour (mid exposure time) to header ~~
+- BERV is not corrected for flux weighting (can this be done with the exposuremeter?)
 
 ***
 
@@ -112,6 +114,7 @@ If there are issues related to this please link to them (or at least write the i
 - Need to add fiber to header for all outputs that are for a specific fiber
 - Need user setup script **(in progress) --> INTROOT2**
 - Need dev setup script for new instrument **(in progress) --> INTROOT2**
+- uncertainties are not calculated / propagated
 
 #### New recipes
 - Need an overall polarization recipe (i.e. `extract --> telluric correct --> polar --> CCF`)
