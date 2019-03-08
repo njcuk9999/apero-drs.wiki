@@ -53,7 +53,7 @@ If there are issues related to this please link to them (or at least write the i
 
 ## Wave solution
 - Need to implement Etiennes new wave method
-- Need to compare wave solution methods (Etienne has a code for this?)
+- Need to compare wave solution methods (Etienne has a code for this? Should it be in the DRS tools?)
 - Check and improve QC
 - `ic_littrow_ordeR_init` has no effect? (Issue [#503](https://github.com/njcuk9999/spirou_py3/issues/503))
 - cal_HC triplet fit seems to ignore first and last order (Issue [#502](https://github.com/njcuk9999/spirou_py3/issues/502))
@@ -70,8 +70,9 @@ If there are issues related to this please link to them (or at least write the i
 ### BERV
 - Need a back up when BERV fails for online mode (Issue [#545](https://github.com/njcuk9999/spirou_py3/issues/545))
     - Error connecting to online service (i.e. astropy.utils.iers.iers.IERSRangeError)
-    - Error when running in parallel using gdbm (some OS/python distributions only)
-- Need a way to make BERV parallisable (or wait) when two running at once
+    - ~~Error when running in parallel using gdbm (some OS/python distributions only)~~
+- ~~Need a way to make BERV parallisable (or wait) when two running at once~~
+- ~~ add observation hour (mid exposure time) to header ~~
 
 ***
 
@@ -91,7 +92,7 @@ If there are issues related to this please link to them (or at least write the i
 #### CCF
 - RVC should not be corrected with OBJ_DARK in `cal_CCF_E2DS_FP_spirou.py`
 - Need to use recon files in CCF code (to add/modify mask in regions with large transmission)
-- Need to add wmeanref for AB and C fibers to the header
+- ~~Need to add wmeanref for AB and C fibers to the header~~
 - Check and improve QC
 - How should `cal_CCF_E2DS_FP_spirou.py` handle the wave solution (Issue [#530](https://github.com/njcuk9999/spirou_py3/issues/530))
 
