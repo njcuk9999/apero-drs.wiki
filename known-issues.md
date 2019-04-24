@@ -43,6 +43,8 @@ If there are issues related to this please link to them (or at least write the i
 ## Shape
 - Need QC for shape file (currently None)
 - Shape occasionally failing [#540](https://github.com/njcuk9999/spirou_py3/issues/999)
+- slit code numpy.correlate freezes some times (i.e. similar loops take ~5s for first few and then ~ 30 mins for later ones) - why? - no answer from google searches
+
 
 ***
 
