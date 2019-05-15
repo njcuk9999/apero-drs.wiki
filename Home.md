@@ -26,7 +26,7 @@
 ### Todo lists
 - [Known Issues](https://github.com/njcuk9999/spirou_py3/wiki/known-issues)
 - [TERRAPIPE todo list](https://github.com/njcuk9999/spirou_py3/wiki/terrapipe-todo-list)
-
+- [Etienne/Neil todo](https://docs.google.com/document/d/1pQZ2zM-7MJjhX2SgQbr52DKMI8O985JE2HnWuxTDK0M/edit?usp=sharing)
 
 ### Manuals (out of date)
 - [User manual page](./documentation/User_guide_spirou_drs.pdf "User manual page")
