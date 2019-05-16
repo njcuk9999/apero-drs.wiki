@@ -40,6 +40,8 @@
 
 ### Other
 - [DRS Realtime Trigger and Processing Tools](https://github.com/njcuk9999/spirou_py3/wiki/DRS-Realtime-Trigger-and-Processing-Tools)
+- [Mark down cheat sheet](https://github.com/njcuk9999/spirou_py3/invitations)
+- [git cheat sheet]()
 
 
 
