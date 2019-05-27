@@ -24,6 +24,7 @@
 
 
 ### Todo lists
+- [Todo as of May 27th](https://docs.google.com/document/d/1uSViC8hf7gaT5JhsGQtdi3db3GP9YEcB01jOzmBb2GY/edit?usp=sharing)
 - [Known Issues](https://github.com/njcuk9999/spirou_py3/wiki/known-issues)
 - [TERRAPIPE todo list](https://github.com/njcuk9999/spirou_py3/wiki/terrapipe-todo-list)
 - [Etienne/Neil todo](https://docs.google.com/document/d/1pQZ2zM-7MJjhX2SgQbr52DKMI8O985JE2HnWuxTDK0M/edit?usp=sharing)
