@@ -14,3 +14,6 @@ and same for all the nights of the run
 10. apero_processing.py SPIROU 20AQ06_limited_run.ini --test=True to see the commands you will run
 11. screen
 12. apero_processing without the test option
+
+Here is an example of limited_run.ini script for this run:
+https://pastebin.com/U1L6Q4M8
