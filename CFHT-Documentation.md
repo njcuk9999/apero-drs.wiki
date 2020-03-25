@@ -12,4 +12,4 @@ cp /data/sessions/spirou/20AQ06-Mar10/2*{a,c,d,f,o}.fits /data/spirou3/20AQ06/20
 9. apero_validate.py SPIROU
 10. apero_processing.py SPIROU 20AQ06_limited_run.ini --test=True to see the commands you will run
 11. screen
-12. apero_processing wit
+12. apero_processing without the test option
