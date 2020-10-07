@@ -1,31 +1,33 @@
 # APERO Recipes
 
 ### Contents
-    - [preprocessing](#1-preprocessing-recipe)
-    - [dark master](#2-dark-master-recipe)
-    - [bad pixel](#3-bad-pixel-correction-recipe)
-    - [localisation](#4-localisation-recipe)
-    - [shape master](#5-shape-master-recipe)
-    - [shape (local)](#6-shape-per-night-recipe)
-    - [flat/blaze](#7-flatblaze-correction-recipe)
-    - [thermal](#8-thermal-correction-recipe)
-    - [leak master](#9-master-leak-correction-recipe)
-    - [wavelength master](#10-master-wavelength-solution-recipe)
-    - [wavelength (local)](#11-nightly-wavelength-solution-recipe)
-    - [extraction](#12-extraction-recipe)
-    - [leak correction](#13-leak-correction-recipe)
-    - [make telluric](#14-make-telluric-recipe)
-    - [fit telluric](#15-fit-telluric-recipe)
-    - [make template](#16-make-template-recipe)
-    - [ccf](#17-ccf-recipe)
-    - [polarimetry](#18-polarimetry-recipe)
+- [preprocessing](#1-preprocessing-recipe)
+- [dark master](#2-dark-master-recipe)
+- [bad pixel](#3-bad-pixel-correction-recipe)
+- [localisation](#4-localisation-recipe)
+- [shape master](#5-shape-master-recipe)
+- [shape (local)](#6-shape-per-night-recipe)
+- [flat/blaze](#7-flatblaze-correction-recipe)
+- [thermal](#8-thermal-correction-recipe)
+- [leak master](#9-master-leak-correction-recipe)
+- [wavelength master](#10-master-wavelength-solution-recipe)
+- [wavelength (local)](#11-nightly-wavelength-solution-recipe)
+- [extraction](#12-extraction-recipe)
+- [leak correction](#13-leak-correction-recipe)
+- [make telluric](#14-make-telluric-recipe)
+- [fit telluric](#15-fit-telluric-recipe)
+- [make template](#16-make-template-recipe)
+- [ccf](#17-ccf-recipe)
+- [polarimetry](#18-polarimetry-recipe)
+
+
 
 ---
+### Notes
 
-
-Note These are not in the required run order.
-Please do not run them in this order.
-See [APERO run order](#APERO-run-order) for the correct order.
+1. Note These are not in the required run order. Please do not run them in this order.
+2. Note this document should be consistent with the [main README.md](https://github.com/njcuk9999/apero-drs/blob/master/README.md) please report any differences (or update)
+3. Note this document should be consistent with the [documentation](http://venus.astro.umontreal.ca/~cook/apero-drs/user/spirou/recipes_spirou.html) please report any differences
 
 
 ### 1 Preprocessing Recipe
@@ -54,6 +56,13 @@ DRS_DATA_WORKING   \\ default: "tmp" directory
 
 None
 
+##### *Questions*:
+
+- have a question? write it here
+
+##### *Comments*:
+
+- have a comment? write it here
 
 
 
@@ -93,6 +102,15 @@ None
 ##### *Notes*:
 
 Does not require a master night choice - finds darks from all preprocessed nights.
+
+
+##### *Questions*:
+
+- have a question? write it here
+
+##### *Comments*:
+
+- have a comment? write it here
 
 
 
@@ -136,6 +154,15 @@ DEBUG_{ODOMETER_CODE}_pp_background.fits \\ debug background file (7x3100x4088)
 ```
 BADPIX_MAP
 ```
+
+
+##### *Questions*:
+
+- have a question? write it here
+
+##### *Comments*:
+
+- have a comment? write it here
 
 
 
@@ -184,6 +211,15 @@ DEBUG_{ODOMETER_CODE}_pp_background.fits \\ debug background file (7x3100x4088)
 LOC_MINMAX_CENTS, LOC_MIN_CENTS_THRES, LOC_FINDING_ORDERS, LOC_IM_SAT_THRES,
 LOC_ORD_VS_RMS, LOC_CHECK_COEFFS, LOC_FIT_RESIDUALS
 ```
+
+
+##### *Questions*:
+
+- have a question? write it here
+
+##### *Comments*:
+
+- have a comment? write it here
 
 
 
@@ -239,6 +275,15 @@ SHAPE_DX, SHAPE_ANGLE_OFFSET_ALL, SHAPE_ANGLE_OFFSET, SHAPE_LINEAR_TPARAMS
 ```
 
 
+##### *Questions*:
+
+- have a question? write it here
+
+##### *Comments*:
+
+- have a comment? write it here
+
+
 
 
 
@@ -283,6 +328,15 @@ DEBUG_{ODOMETER_CODE}_pp_background.fits \\ debug background file (7x3100x4088)
 ```
 SHAPE_DX, SHAPE_ANGLE_OFFSET_ALL, SHAPE_ANGLE_OFFSET, SHAPE_LINEAR_TPARAMS
 ```
+
+
+##### *Questions*:
+
+- have a question? write it here
+
+##### *Comments*:
+
+- have a comment? write it here
 
 
 
@@ -331,6 +385,15 @@ DEBUG_{ODOMETER_CODE}_pp_background.fits       \\ debug background file (7x3100x
 FLAT_ORDER_FIT_EDGES1, FLAT_ORDER_FIT_EDGES2, FLAT_BLAZE_ORDER1,
 FLAT_BLAZE_ORDER2
 ```
+
+
+##### *Questions*:
+
+- have a question? write it here
+
+##### *Comments*:
+
+- have a comment? write it here
 
 
 
@@ -384,6 +447,15 @@ DEBUG_{ODOMETER_CODE}_pp_background.fits       \\ debug background file (7x3100x
 None
 
 
+##### *Questions*:
+
+- have a question? write it here
+
+##### *Comments*:
+
+- have a comment? write it here
+
+
 
 
 
@@ -420,6 +492,20 @@ WAVE_{FIBER} {NIGHT_NAME} {FILENAME} {HUMAN DATE} {UNIX DATE}
 ##### *Plots*:
 
 None
+
+
+##### *Questions*:
+
+- have a question? write it here
+
+##### *Comments*:
+
+- have a comment? write it here
+
+
+
+--- 
+
 
 ### 10 Master wavelength solution Recipe
 
@@ -481,6 +567,17 @@ EXTRACT_S1D, EXTRACT_S1D_WEIGHT, WAVE_FIBER_COMPARISON, WAVE_FIBER_COMP, WAVENIG
 ```
 
 
+##### *Questions*:
+
+- have a question? write it here
+
+##### *Comments*:
+
+- have a comment? write it here
+
+
+
+
 
 
 ---
@@ -535,6 +632,18 @@ CCF_RV_FIT CCF_RV_FIT_LOOP EXTRACT_S1D EXTRACT_S1D_WEIGHT
 ```
 
 
+##### *Questions*:
+
+- have a question? write it here
+
+##### *Comments*:
+
+- have a comment? write it here
+
+
+
+
+
 
 
 ---
@@ -583,6 +692,17 @@ EXTRACT_SPECTRAL_ORDER2, EXTRACT_S1D, EXTRACT_S1D_WEIGHT
 ```
 
 
+##### *Questions*:
+
+- have a question? write it here
+
+##### *Comments*:
+
+- have a comment? write it here
+
+
+
+
 
 
 ---
@@ -620,6 +740,18 @@ DEBUG_{ODOMETER_CODE}_pp_background.fits          \\ debug background file (7x31
 ##### *Plots*:
 
 None
+
+
+
+
+
+##### *Questions*:
+
+- have a question? write it here
+
+##### *Comments*:
+
+- have a comment? write it here
 
 
 
@@ -663,6 +795,17 @@ TELLU_TRANS_{FIBER} {NIGHT_NAME} {FILENAME} {HUMAN DATE} {UNIX DATE}
 ```
 MKTELLU_WAVE_FLUX1, MKTELLU_WAVE_FLUX2
 ```
+
+
+##### *Questions*:
+
+- have a question? write it here
+
+##### *Comments*:
+
+- have a comment? write it here
+
+
 
 
 
@@ -719,6 +862,18 @@ FTELLU_WAVE_SHIFT2, FTELLU_RECON_ABSO1, FTELLU_RECON_ABSO2
 
 
 
+##### *Questions*:
+
+- have a question? write it here
+
+##### *Comments*:
+
+- have a comment? write it here
+
+
+
+
+
 
 ---
 
@@ -765,6 +920,17 @@ BigCube_{OBJNAME}_{filetype}_{FIBER}.fits   \\ Cube of obs making template star 
 ```
 EXTRACT_S1D
 ```
+
+
+
+##### *Questions*:
+
+- have a question? write it here
+
+##### *Comments*:
+
+- have a comment? write it here
+
 
 
 
@@ -818,6 +984,18 @@ CCF_RV_FIT, CCF_RV_FIT_LOOP, CCF_SWAVE_REF, CCF_PHOTON_UNCERT
 
 
 
+##### *Questions*:
+
+- have a question? write it here
+
+##### *Comments*:
+
+- have a comment? write it here
+
+
+
+
+
 ---
 
 ### 18 Polarimetry Recipe
@@ -863,4 +1041,15 @@ DRS_DATA_REDUC   \\ default: "reduced" directory
 POLAR_CONTINUUM, POLAR_RESULTS, POLAR_STOKES_I, POLAR_LSD,
 EXTRACT_S1D, EXTRACT_S1D_WEIGHT
 ```
+
+
+
+##### *Questions*:
+
+- have a question? write it here
+
+##### *Comments*:
+
+- have a comment? write it here
+
 
