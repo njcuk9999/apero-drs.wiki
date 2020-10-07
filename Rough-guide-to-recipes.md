@@ -30,6 +30,8 @@
 3. Note this document should be consistent with the [documentation](http://venus.astro.umontreal.ca/~cook/apero-drs/user/spirou/recipes_spirou.html) please report any differences
 
 
+---
+
 ### 1 Preprocessing Recipe
 
 Cleans file of detector effects.
@@ -65,6 +67,7 @@ None
 - have a comment? write it here
 
 
+[Back to top](https://github.com/njcuk9999/apero-drs/wiki/Rough-guide-to-recipes#apero-recipes)
 
 ---
 
@@ -115,6 +118,8 @@ Does not require a master night choice - finds darks from all preprocessed night
 
 
 
+
+[Back to top](https://github.com/njcuk9999/apero-drs/wiki/Rough-guide-to-recipes#apero-recipes)
 
 ---
 
@@ -168,6 +173,8 @@ BADPIX_MAP
 
 
 
+
+[Back to top](https://github.com/njcuk9999/apero-drs/wiki/Rough-guide-to-recipes#apero-recipes)
 
 ---
 
@@ -224,6 +231,8 @@ LOC_ORD_VS_RMS, LOC_CHECK_COEFFS, LOC_FIT_RESIDUALS
 
 
 
+
+[Back to top](https://github.com/njcuk9999/apero-drs/wiki/Rough-guide-to-recipes#apero-recipes)
 
 ---
 
@@ -287,6 +296,8 @@ SHAPE_DX, SHAPE_ANGLE_OFFSET_ALL, SHAPE_ANGLE_OFFSET, SHAPE_LINEAR_TPARAMS
 
 
 
+[Back to top](https://github.com/njcuk9999/apero-drs/wiki/Rough-guide-to-recipes#apero-recipes)
+
 ---
 
 ### 6 Shape (per night) Recipe
@@ -341,6 +352,7 @@ SHAPE_DX, SHAPE_ANGLE_OFFSET_ALL, SHAPE_ANGLE_OFFSET, SHAPE_LINEAR_TPARAMS
 
 
 
+[Back to top](https://github.com/njcuk9999/apero-drs/wiki/Rough-guide-to-recipes#apero-recipes)
 
 ---
 
@@ -399,6 +411,7 @@ FLAT_BLAZE_ORDER2
 
 
 
+[Back to top](https://github.com/njcuk9999/apero-drs/wiki/Rough-guide-to-recipes#apero-recipes)
 
 ---
 
@@ -458,6 +471,7 @@ None
 
 
 
+[Back to top](https://github.com/njcuk9999/apero-drs/wiki/Rough-guide-to-recipes#apero-recipes)
 
 ---
 
@@ -503,8 +517,9 @@ None
 - have a comment? write it here
 
 
+[Back to top](https://github.com/njcuk9999/apero-drs/wiki/Rough-guide-to-recipes#apero-recipes)
 
---- 
+---
 
 
 ### 10 Master wavelength solution Recipe
@@ -579,6 +594,7 @@ EXTRACT_S1D, EXTRACT_S1D_WEIGHT, WAVE_FIBER_COMPARISON, WAVE_FIBER_COMP, WAVENIG
 
 
 
+[Back to top](https://github.com/njcuk9999/apero-drs/wiki/Rough-guide-to-recipes#apero-recipes)
 
 ---
 
@@ -645,6 +661,7 @@ CCF_RV_FIT CCF_RV_FIT_LOOP EXTRACT_S1D EXTRACT_S1D_WEIGHT
 
 
 
+[Back to top](https://github.com/njcuk9999/apero-drs/wiki/Rough-guide-to-recipes#apero-recipes)
 
 ---
 
@@ -704,6 +721,7 @@ EXTRACT_SPECTRAL_ORDER2, EXTRACT_S1D, EXTRACT_S1D_WEIGHT
 
 
 
+[Back to top](https://github.com/njcuk9999/apero-drs/wiki/Rough-guide-to-recipes#apero-recipes)
 
 ---
 
@@ -755,6 +773,7 @@ None
 
 
 
+[Back to top](https://github.com/njcuk9999/apero-drs/wiki/Rough-guide-to-recipes#apero-recipes)
 
 ---
 
@@ -811,6 +830,7 @@ MKTELLU_WAVE_FLUX1, MKTELLU_WAVE_FLUX2
 
 
 
+[Back to top](https://github.com/njcuk9999/apero-drs/wiki/Rough-guide-to-recipes#apero-recipes)
 
 ---
 
@@ -874,6 +894,7 @@ FTELLU_WAVE_SHIFT2, FTELLU_RECON_ABSO1, FTELLU_RECON_ABSO2
 
 
 
+[Back to top](https://github.com/njcuk9999/apero-drs/wiki/Rough-guide-to-recipes#apero-recipes)
 
 ---
 
@@ -935,6 +956,7 @@ EXTRACT_S1D
 
 
 
+[Back to top](https://github.com/njcuk9999/apero-drs/wiki/Rough-guide-to-recipes#apero-recipes)
 
 ---
 
@@ -995,6 +1017,7 @@ CCF_RV_FIT, CCF_RV_FIT_LOOP, CCF_SWAVE_REF, CCF_PHOTON_UNCERT
 
 
 
+[Back to top](https://github.com/njcuk9999/apero-drs/wiki/Rough-guide-to-recipes#apero-recipes)
 
 ---
 
@@ -1053,3 +1076,4 @@ EXTRACT_S1D, EXTRACT_S1D_WEIGHT
 - have a comment? write it here
 
 
+[Back to top](https://github.com/njcuk9999/apero-drs/wiki/Rough-guide-to-recipes#apero-recipes)
