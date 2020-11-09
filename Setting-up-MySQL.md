@@ -59,7 +59,7 @@ Connect via:
 
 Install via pip
 ```
-pip install mysql.connector
+pip install mysql-connector-python
 ```
 
 Using in python
@@ -68,3 +68,5 @@ import mysql.connector as mysql
 
 db = mysql.connect(host='localhost', user='newuser', passwd='password')
 ```
+
+**Note:** DO NOT install `mysql-connector` (it must be `mysql-connector-python`)
