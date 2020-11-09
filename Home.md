@@ -44,6 +44,6 @@
 - [DRS Realtime Trigger and Processing Tools](https://github.com/njcuk9999/spirou_py3/wiki/DRS-Realtime-Trigger-and-Processing-Tools)
 - [Mark down cheat sheet](https://github.com/njcuk9999/spirou_py3/invitations)
 - [git cheat sheet](https://github.com/njcuk9999/spirou_py3/wiki/Commands-to-be-used-to-commit-and-pull-things-to-github)
-
+- [Setting up MySQL](https://github.com/njcuk9999/apero-drs/wiki/Setting-up-MySQL)
 
 
