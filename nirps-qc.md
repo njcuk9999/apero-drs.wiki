@@ -1,1 +1,1 @@
-# NIRPS Quality control working group documentation
+# NIRPS Quality control data working group documentation
