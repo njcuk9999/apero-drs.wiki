@@ -6,6 +6,7 @@
 2) [QC data working group](https://github.com/njcuk9999/spirou_py3/wiki/spirou-qc)
 3) [Extraction/telluric data working group](https://github.com/njcuk9999/spirou_py3/wiki/spirou-et)
 4) [Radial velocity data working group](https://github.com/njcuk9999/spirou_py3/wiki/spirou-rv)
+5) [ARI](http://apero.exoplanets.ca/ari/spirou)
 
 ## NIRPS
 
@@ -13,6 +14,7 @@
 2) [QC data working group](https://github.com/njcuk9999/spirou_py3/wiki/nirps-qc)
 3) [Extraction/telluric data working group](https://github.com/njcuk9999/spirou_py3/wiki/nirps-et)
 4) [Radial velocity data working group](https://github.com/njcuk9999/spirou_py3/wiki/nirps-rv)
+5) [ARI](http://apero.exoplanets.ca/ari/nirps)
 
 ## Admin
 
