@@ -2,9 +2,9 @@
 
 1) [File structure](https://github.com/njcuk9999/apero-drs/wiki/file-structure#spirou--group-spirou)
 2) [Additional tools](https://github.com/njcuk9999/apero-drs/wiki/additional-tools)
-3) [Login details]()
-4) [Github]()
-5) [Python]()
+3) [Login details](https://github.com/njcuk9999/apero-drs/wiki/spirou-general#login-details)
+4) [Github](https://github.com/njcuk9999/apero-drs/wiki/spirou-general#github)
+5) [Python](https://github.com/njcuk9999/apero-drs/wiki/spirou-general#python)
 
 ## Login details
 
