@@ -10,4 +10,10 @@ spirou-client@maestria.astro.umontreal.ca    (Working)
 
 spirou-client@rali.astro.umontreal.ca    (APERO, LBL reduction only)
 
+i.e.
+
+```
+ssh -XY -oport=5822 spirou-client@maestria.astro.umontreal.ca
+```
+
 Password: Ask Neil, Etienne, Frederique, Charles, Thomas
