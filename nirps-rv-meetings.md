@@ -1,0 +1,1 @@
+# NIRPS Radial velocity data work group meetings
