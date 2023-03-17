@@ -34,6 +34,7 @@ Contact neil.cook@umontreal.ca for more info.
 - apero drs git dir:     `/cosmos99/spirou/apero-bin/apero-drs-stable/`
 - apero utils git dir:   `/cosmos99/spirou/apero-bin/apero-utils/`
 - lbl git dir:           `/cosmos99/spirou/apero-bin/lbl/`
+- lbl data dir:          `/cosmos99/spirou/lbl-data/`
 - home dir:              `/cosmos99/spirou/home/`
 - python dir:            `/cosmos99/spirou/bin/miniconda3`
 - pycharm dir:           `/cosmos99/spirou/bin/pycharm`
@@ -56,6 +57,7 @@ Contact neil.cook@umontreal.ca for more info.
 - apero drs git dir:     `/cosmos99/nirps/apero-bin/apero-drs-stable/`
 - apero utils git dir:   `/cosmos99/nirps/apero-bin/apero-utils/`
 - lbl git dir:           `/cosmos99/nirps/apero-bin/lbl/`
+- lbl data dir:          `/cosmos99/nirps/lbl-data/`
 - home dir:              `/cosmos99/nirps/home/`
 - python dir:            `/cosmos99/nirps/bin/miniconda3`
 - pycharm dir:           `/cosmos99/nirps/bin/pycharm`
