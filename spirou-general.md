@@ -2,7 +2,9 @@
 
 1) [File structure](https://github.com/njcuk9999/apero-drs/wiki/file-structure#spirou--group-spirou)
 2) [Additional tools](https://github.com/njcuk9999/apero-drs/wiki/additional-tools)
-
+3) [Login details]()
+4) [Github]()
+5) [Python]()
 
 ## Login details
 
@@ -16,6 +18,8 @@ i.e.
 ssh -XY -oport=5822 spirou-client@maestria.astro.umontreal.ca
 ```
 
+
+
 Password: Ask Neil, Etienne, Frederique, Charles, Thomas
 
 
@@ -27,3 +31,20 @@ The `spirou-admin`, `spirou-client` accounts are linked by ssh-key to the apero-
 If possible please do not change the code in the `/cosmos99` directories directory.
 
 Instead, correct the code locally, commit to GitHub and checkout / pull on `/cosmos99`
+
+
+## Python
+
+Please do not install any packages to the base conda environment.
+
+### Create New environment
+
+	conda create --name={conda env name} python=3.9
+
+### See current environments
+
+	conda env list
+
+### Remove environment
+
+	conda remove --name {conda env name} --all
