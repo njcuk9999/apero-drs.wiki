@@ -10,3 +10,12 @@
 6) [Pycharm/Github Guides](https://github.com/njcuk9999/spirou_py3/wiki#pycharmgithub-guides)
 7) [Other](https://github.com/njcuk9999/spirou_py3/wiki#other)
 8) [UdeM](https://github.com/njcuk9999/apero-drs/wiki/udem)
+      - [SPIROU General](https://github.com/njcuk9999/spirou_py3/wiki/spirou-general)
+      - [SPIROU QC](https://github.com/njcuk9999/spirou_py3/wiki/spirou-qc)
+      - [SPIROU ET](https://github.com/njcuk9999/spirou_py3/wiki/spirou-et)
+      - [SPIROU RV](https://github.com/njcuk9999/spirou_py3/wiki/spirou-rv)
+      - [NIRPS General](https://github.com/njcuk9999/spirou_py3/wiki/nirps-general)
+      - [NIRPS QC](https://github.com/njcuk9999/spirou_py3/wiki/nirps-qc)
+      - [NIRPS ET](https://github.com/njcuk9999/spirou_py3/wiki/nirps-et)
+      - [NIRPS RV](https://github.com/njcuk9999/spirou_py3/wiki/nirps-rv)
+
