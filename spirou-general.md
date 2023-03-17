@@ -6,8 +6,8 @@
 
 ## Login details
 
-nirps-client@maestria.astro.umontreal.ca    (Working)
+spirou-client@maestria.astro.umontreal.ca    (Working)
 
-nirps-client@rali.astro.umontreal.ca    (APERO, LBL reduction only)
+spirou-client@rali.astro.umontreal.ca    (APERO, LBL reduction only)
 
 Password: Ask Neil, Etienne, Charles, Thomas
