@@ -6,6 +6,8 @@
 4) [Github](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#github)
 5) [Python](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#python)
 
+---
+
 ## Login details
 
 nirps-client@maestria.astro.umontreal.ca    (Working)
@@ -22,6 +24,9 @@ ssh -XY -oport=5822 nirps-client@maestria.astro.umontreal.c
 
 Password: Ask Neil, Etienne, Frederique, Charles, Thomas
 
+---
+
+
 ## Github
 
 The `nirps-admin`, `nirps-client` accounts are linked by ssh-key to the apero-drs GitHub account.
@@ -29,6 +34,9 @@ The `nirps-admin`, `nirps-client` accounts are linked by ssh-key to the apero-dr
 If possible please do not change the code in the `/cosmos99` directories directory.
 
 Instead, correct the code locally, commit to GitHub and checkout / pull on `/cosmos99`
+
+---
+
 
 
 ## Python
