@@ -9,7 +9,7 @@
 5) [DRS Guides](https://github.com/njcuk9999/spirou_py3/wiki#drs-guides)
 6) [Pycharm/Github Guides](https://github.com/njcuk9999/spirou_py3/wiki#pycharmgithub-guides)
 7) [Other](https://github.com/njcuk9999/spirou_py3/wiki#other)
-8) [UdeM](https://github.com/njcuk9999/spirou_py3/wiki#udem)
+8) [UdeM](https://github.com/njcuk9999/apero-drs/wiki/udem)
 
 ### Most recent released version:
 - [version 0.4.005 (alpha pre-release)](https://github.com/njcuk9999/spirou_py3/releases/tag/v0.4.005) 
