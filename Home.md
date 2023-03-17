@@ -12,7 +12,7 @@
 8) [UdeM](https://github.com/njcuk9999/apero-drs/wiki/udem)
 
 ### Most recent released version:
-- [version 0.7.275 (beta)](https://github.com/njcuk9999/spirou_py3/releases/tag/v0.7.275) 
+- [version 0.7.275 (beta)](https://github.com/njcuk9999/apero-drs/releases/tag/0.7.275) 
 
 ### Manuals
 - [APERO website](http://apero.exoplanets.ca/)
