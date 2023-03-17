@@ -1,5 +1,7 @@
 # University of Montreal Documentation
 
+For password: Ask Neil, Etienne, Frederique, Charles, Thomas
+
 ## SPIROU
 
 1) [General](https://github.com/njcuk9999/spirou_py3/wiki/spirou-general)
