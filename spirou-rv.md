@@ -1,0 +1,1 @@
+# SPIROU Radial velocity data working group documentation
