@@ -1,0 +1,1 @@
+# NIRPS Extraction/Telluric data working group meeting
