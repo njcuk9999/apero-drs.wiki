@@ -9,4 +9,12 @@ nirps-client@maestria.astro.umontreal.ca    (Working)
 
 nirps-client@rali.astro.umontreal.ca    (APERO, LBL reduction only)
 
+
+i.e.
+
+```
+ssh -XY -oport=5822 nirps-client@maestria.astro.umontreal.c
+```
+
+
 Password: Ask Neil, Etienne, Frederique, Charles, Thomas
