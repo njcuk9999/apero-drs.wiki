@@ -2,6 +2,9 @@
 
 1) [File structure](https://github.com/njcuk9999/apero-drs/wiki/file-structure#nirps-group-nirps)
 2) [Additional tools](https://github.com/njcuk9999/apero-drs/wiki/additional-tools)
+3) [Login details](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#login-details)
+4) [Github](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#github)
+5) [Python](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#python)
 
 ## Login details
 
@@ -28,3 +31,18 @@ If possible please do not change the code in the `/cosmos99` directories directo
 Instead, correct the code locally, commit to GitHub and checkout / pull on `/cosmos99`
 
 
+## Python
+
+Please do not install any packages to the base conda environment.
+
+### Create New environment
+
+	conda create --name={conda env name} python=3.9
+
+### See current environments
+
+	conda env list
+
+### Remove environment
+
+	conda remove --name {conda env name} --all
