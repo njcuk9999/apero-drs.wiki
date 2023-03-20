@@ -3,3 +3,5 @@
 1) [Meeting notes](https://github.com/njcuk9999/apero-drs/wiki/nirps-qc-meetings)
 
 2) [Github directory for scripts](https://github.com/njcuk9999/apero-utils/tree/master/nirps/toolbox/quality_control)
+
+3) [Checks](https://github.com/njcuk9999/apero-drs/wiki/qc-qc-checks)
