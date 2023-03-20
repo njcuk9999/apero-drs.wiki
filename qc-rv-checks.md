@@ -17,6 +17,7 @@
          - save to google sheet for future use
          - can be a list of objects per target
     - All WP1&2 targets have an LBL output
+    - Compare APERO CCF, APERO LBL, ESO CCF, ESO LBL
 
 
 
