@@ -1,4 +1,4 @@
-# SPIRou DRS wiki
+# APERO wiki
 
 ### Contents
 
