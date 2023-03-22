@@ -25,7 +25,7 @@ where:
   - Note all previous reductions will be removed from the ARI tables use the skip options to not regenerate 
 other profiles which you do not wish to update now
 
-For `{apero conda env}` and `{apero profile source}` see [NIRPS](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#apero-setup) or [SPIROU](https://github.com/njcuk9999/apero-drs/wiki/spirou-general#apero-setup)
+For `{apero conda env}` and `{apero profile source}` see [APERO setup for NIRPS](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#apero-setup) or [APERO setup for SPIROU](https://github.com/njcuk9999/apero-drs/wiki/spirou-general#apero-setup)
 
 ***
 
@@ -56,7 +56,7 @@ where:
   - Note you can leave out the `--obsdir` to reduce all directories
   - Note these 
 
-For `{apero conda env}` and `{apero profile source}` see [NIRPS](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#apero-setup) or [SPIROU](https://github.com/njcuk9999/apero-drs/wiki/spirou-general#apero-setup)
+For `{apero conda env}` and `{apero profile source}` see [APERO setup for NIRPS](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#apero-setup) or [APERO setup for SPIROU](https://github.com/njcuk9999/apero-drs/wiki/spirou-general#apero-setup)
 
 ***
 
@@ -82,4 +82,4 @@ Multiple objects:
 ```
 
 
-For `{apero conda env}` and `{apero profile source}` see [NIRPS](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#apero-setup) or [SPIROU](https://github.com/njcuk9999/apero-drs/wiki/spirou-general#apero-setup)
+For `{apero conda env}` and `{apero profile source}` see [APERO setup for NIRPS](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#apero-setup) or [APERO setup for SPIROU](https://github.com/njcuk9999/apero-drs/wiki/spirou-general#apero-setup)
