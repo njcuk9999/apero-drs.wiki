@@ -76,10 +76,10 @@ Login to account:
 {apero conda env} steps:
 ```
 >> conda deactivate    // 5 times
+>> conda activate apero-env-07
 ```
 {apero profile source} steps:
 ```
->> conda activate apero-env-07
 >> spirou_07276
 ```
 
