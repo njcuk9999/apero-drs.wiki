@@ -14,8 +14,9 @@ last update: 2023-03-13
 
 URL to visit page: http://apero.exoplanets.ca/ari/
 
-    cd /cosmos99/spirou/apero-bin/apero-utils/general/apero_reduction_interface
-    python simple_ari.py {profile name}.yaml
+    >> {apero conda env}
+    >> cd /cosmos99/spirou/apero-bin/apero-utils/general/apero_reduction_interface
+    >> python simple_ari.py {profile name}.yaml
 
 where:
 
@@ -24,6 +25,7 @@ where:
   - Note all previous reductions will be removed from the ARI tables use the skip options to not regenerate 
 other profiles which you do not wish to update now
 
+For `{apero conda env}` and `{apero profile source}` see [APERO setup](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#apero-setup)
 
 ***
 
@@ -41,8 +43,9 @@ Current procedure:
   - requires matching templates to objects
 
 
-    cd /cosmos99/spirou/apero-bin/apero-utils/nirps/manual_trigger
-    python manual_trigger.py {profile name}.yaml --obsdir={obs dirs}
+    >> {apero conda env}
+    >> cd /cosmos99/spirou/apero-bin/apero-utils/nirps/manual_trigger
+    >> python manual_trigger.py {profile name}.yaml --obsdir={obs dirs}
 
 where:
 
@@ -53,11 +56,13 @@ where:
   - Note you can leave out the `--obsdir` to reduce all directories
   - Note these 
 
+For `{apero conda env}` and `{apero profile source}` see [APERO setup](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#apero-setup)
+
 
 ***
 
 
-## APERO astrometrics
+## APERO Astrometrics
 
 Full documentation [here](http://apero.exoplanets.ca/auto/tool_definitions/default/rdefinition_ASTROM.html)
 
@@ -65,13 +70,17 @@ Quick guide:
 
 Single object:
 ```
->> conda activate {apero conda env}
+>> {apero conda env}
 >> {apero profile source}
 >> apero_astrometrics.py {OBJECT NAME}
-````
+```
+
 Multiple objects:
 ```
 >> conda activate {apero conda env}
 >> {apero profile source}
 >> apero_astrometrics.py {OBJECT NAME 1},{OBJECT NAME 2},{OBJECT NAME3}
 ```
+
+
+For `{apero conda env}` and `{apero profile source}` see [APERO setup](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#apero-setup)
