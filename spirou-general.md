@@ -69,9 +69,17 @@ This is the current profiles to use on maestria or rali for nirps
 
 ### SPIROU
 
+Login to account:
 ```
 >> ssh -XY spirou-client@maestira
+```
+{apero conda env} steps:
+```
 >> conda deactivate    // 5 times
+```
+{apero profile source} steps:
+```
 >> conda activate apero-env-07
 >> spirou_07276
 ```
+
