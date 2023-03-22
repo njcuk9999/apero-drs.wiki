@@ -5,6 +5,7 @@
 3) [Login details](https://github.com/njcuk9999/apero-drs/wiki/spirou-general#login-details)
 4) [Github](https://github.com/njcuk9999/apero-drs/wiki/spirou-general#github)
 5) [Python](https://github.com/njcuk9999/apero-drs/wiki/spirou-general#python)
+6) [APERO setup](https://github.com/njcuk9999/apero-drs/wiki/spirou-general#apero-setup)
 
 ---
 
@@ -57,3 +58,20 @@ Please do not install any packages to the base conda environment.
 ### Remove environment
 
 	conda remove --name {conda env name} --all
+
+
+
+---
+
+## APERO setup
+
+This is the current profiles to use on maestria or rali for nirps
+
+### SPIROU
+
+```
+>> ssh -XY spirou-client@maestira
+>> conda deactivate    // 5 times
+>> conda activate apero-env-07
+>> spirou_07276
+```
