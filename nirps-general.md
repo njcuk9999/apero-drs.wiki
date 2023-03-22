@@ -5,6 +5,7 @@
 3) [Login details](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#login-details)
 4) [Github](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#github)
 5) [Python](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#python)
+6) [APERO setup](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#apero-setup)
 
 ---
 
@@ -54,3 +55,28 @@ Please do not install any packages to the base conda environment.
 ### Remove environment
 
 	conda remove --name {conda env name} --all
+
+
+---
+
+## APERO setup
+
+This is the current profiles to use on maestria or rali for nirps
+
+### NIRPS HA
+
+```
+>> ssh -XY nirps-client@maestira
+>> conda deactivate    // 5 times
+>> conda activate apero-env-07
+>> nirps_ha_07276
+```
+
+### NIRPS HE
+
+```
+>> ssh -XY nirps-client@maestira
+>> conda deactivate    // 5 times
+>> conda activate apero-env-07
+>> nirps_he_07276
+```
