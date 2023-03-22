@@ -65,18 +65,32 @@ This is the current profiles to use on maestria or rali for nirps
 
 ### NIRPS HA
 
+Login to account:
 ```
 >> ssh -XY nirps-client@maestira
+```
+{apero conda env} steps:
+```
 >> conda deactivate    // 5 times
+```
+{apero profile source} steps:
+```
 >> conda activate apero-env-07
 >> nirps_ha_07276
 ```
 
 ### NIRPS HE
 
+Login to account:
 ```
 >> ssh -XY nirps-client@maestira
+```
+{apero conda env} steps:
+```
 >> conda deactivate    // 5 times
+```
+{apero profile source} steps:
+```
 >> conda activate apero-env-07
 >> nirps_he_07276
 ```
