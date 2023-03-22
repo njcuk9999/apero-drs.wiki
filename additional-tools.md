@@ -3,6 +3,13 @@
 author: Neil Cook
 last update: 2023-03-13
 
+- [APERO reduction interface](https://github.com/njcuk9999/apero-drs/wiki/additional-tools#apero-reduction-interface-ari)
+- [APERO manual trigger](https://github.com/njcuk9999/apero-drs/wiki/additional-tools#apero-manual-trigger)
+- [APERO astrometrics](https://github.com/njcuk9999/apero-drs/wiki/additional-tools#apero-astrometrics)
+
+
+***
+
 ## Apero reduction interface (ARI)
 
 URL to visit page: http://apero.exoplanets.ca/ari/
@@ -16,6 +23,9 @@ where:
   - These list the apero profiles and directories for each reduction
   - Note all previous reductions will be removed from the ARI tables use the skip options to not regenerate 
 other profiles which you do not wish to update now
+
+
+***
 
 
 ## Apero manual trigger
@@ -43,3 +53,25 @@ where:
   - Note you can leave out the `--obsdir` to reduce all directories
   - Note these 
 
+
+***
+
+
+## APERO astrometrics
+
+Full documentation [here](http://apero.exoplanets.ca/auto/tool_definitions/default/rdefinition_ASTROM.html)
+
+Quick guide:
+
+Single object:
+```
+>> conda activate {apero conda env}
+>> {apero profile source}
+>> apero_astrometrics.py {OBJECT NAME}
+````
+Multiple objects:
+```
+>> conda activate {apero conda env}
+>> {apero profile source}
+>> apero_astrometrics.py {OBJECT NAME 1},{OBJECT NAME 2},{OBJECT NAME3}
+```
