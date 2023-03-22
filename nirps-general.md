@@ -19,7 +19,7 @@ nirps-client@rali.astro.umontreal.ca    (APERO, LBL reduction only)
 i.e.
 
 ```
-ssh -XY -oport=5822 nirps-client@maestria.astro.umontreal.c
+ssh -XY -oport=5822 nirps-client@maestria.astro.umontreal.ca
 ```
 
 
