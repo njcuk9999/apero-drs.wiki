@@ -1,1 +1,1 @@
-# NIRPS Quality control data working group documentation
+# SPIROU Quality control data working group documentation
