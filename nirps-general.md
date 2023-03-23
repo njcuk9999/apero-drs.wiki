@@ -7,7 +7,11 @@
 5) [Python](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#python)
 6) [APERO setup](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#apero-setup)
 
----
+<br/><br/>
+<br/><br/>
+
+***
+
 
 ## Login details
 
@@ -25,7 +29,11 @@ ssh -XY -oport=5822 nirps-client@maestria.astro.umontreal.ca
 
 Password: Ask Neil, Etienne, Frederique, Charles, Thomas
 
----
+<br/><br/>
+<br/><br/>
+
+***
+
 
 
 ## Github
@@ -36,8 +44,10 @@ If possible please do not change the code in the `/cosmos99` directories directo
 
 Instead, correct the code locally, commit to GitHub and checkout / pull on `/cosmos99`
 
----
+<br/><br/>
+<br/><br/>
 
+***
 
 
 ## Python
@@ -57,7 +67,10 @@ Please do not install any packages to the base conda environment.
 	conda remove --name {conda env name} --all
 
 
----
+<br/><br/>
+<br/><br/>
+
+***
 
 ## APERO setup
 
