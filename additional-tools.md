@@ -88,9 +88,11 @@ The {local dir} for the python code can be found here:
 - `/cosmos99/nirps/apero-bin/apero-utils/general/apero_reduction_interface`
 
 To run the code (to update the website) do the following:
+    ```
     >> {apero conda env}
     >> cd {local dir}
     >> python simple_ari.py {profile name}.yaml
+    ```
 
 where:
 
@@ -122,10 +124,11 @@ Current procedure:
 - LBL [not functional yet]
   - requires matching templates to objects
 
-
+    ```
     >> {apero conda env}
     >> cd {local dir}
     >> python manual_trigger.py {profile name}.yaml --obsdir={obs dirs}
+    ```
 
 where:
 
