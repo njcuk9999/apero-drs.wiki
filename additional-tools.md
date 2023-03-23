@@ -3,14 +3,81 @@
 author: Neil Cook
 last update: 2023-03-13
 
-- [APERO reduction interface](https://github.com/njcuk9999/apero-drs/wiki/additional-tools#apero-reduction-interface-ari)
-- [APERO manual trigger](https://github.com/njcuk9999/apero-drs/wiki/additional-tools#apero-manual-trigger)
-- [APERO astrometrics](https://github.com/njcuk9999/apero-drs/wiki/additional-tools#apero-astrometrics)
+- [APERO](https://github.com/njcuk9999/apero-drs/wiki/additional-tools#apero)
+   - [APERO go](https://github.com/njcuk9999/apero-drs/wiki/additional-tools#apero-go)
+   - [APERO get](https://github.com/njcuk9999/apero-drs/wiki/additional-tools#apero-get)
+   - [APERO astrometrics](https://github.com/njcuk9999/apero-drs/wiki/additional-tools#apero-astrometrics)
+
+- [APERO utils](https://github.com/njcuk9999/apero-drs/wiki/additional-tools#apero-utils)
+   - [APERO reduction interface](https://github.com/njcuk9999/apero-drs/wiki/additional-tools#apero-reduction-interface-ari)
+   - [APERO manual trigger](https://github.com/njcuk9999/apero-drs/wiki/additional-tools#apero-manual-trigger)
+
+***
+
+## APERO
+
+APERO is the reduction software for SPIROU and NIRPS (Note NIRPS also has an ESO pipeline)
+
+As well as having the recipes to reduce data APERO also comes with a suite of tools.
+
+All APERO tools require to be in a conda environment setup for APERO and having sourced an apero profile.
+
+For `{apero conda env}` and `{apero profile source}` see [APERO setup for NIRPS](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#apero-setup) or [APERO setup for SPIROU](https://github.com/njcuk9999/apero-drs/wiki/spirou-general#apero-setup)
+
+***
+
+### APERO go
+
+The `apero_go.py` tool will tell you where the various directories are (i.e. the logs, the pre-processed data, the reduced data, the run directory)
+Use as follows:
+These can be found by running:
+```
+>> {apero conda env}
+>> {apero profile source}
+>> apero_go.py --red
+```
+This will should the reduced directory.
+
+### APERO get
+
+The `apero_get.py` tool will copy (or symlink) files using the APERO database to a location of your choosing
 
 
 ***
 
-## Apero reduction interface (ARI)
+### APERO Astrometrics
+
+Full documentation [here](http://apero.exoplanets.ca/auto/tool_definitions/default/rdefinition_ASTROM.html)
+
+Quick guide:
+
+Single object:
+```
+>> {apero conda env}
+>> {apero profile source}
+>> apero_astrometrics.py {OBJECT NAME}
+```
+
+Multiple objects:
+```
+>> conda activate {apero conda env}
+>> {apero profile source}
+>> apero_astrometrics.py {OBJECT NAME 1},{OBJECT NAME 2},{OBJECT NAME3}
+```
+
+
+For `{apero conda env}` and `{apero profile source}` see [APERO setup for NIRPS](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#apero-setup) or [APERO setup for SPIROU](https://github.com/njcuk9999/apero-drs/wiki/spirou-general#apero-setup)
+
+***
+
+## APERO utils
+
+This is a separate github repository for "additional tools" (and a code dump for other scripts related to APERO).
+
+***
+
+
+### APERO reduction interface (ARI)
 
 URL to visit page: http://apero.exoplanets.ca/ari/
 
@@ -29,8 +96,7 @@ For `{apero conda env}` and `{apero profile source}` see [APERO setup for NIRPS]
 
 ***
 
-
-## Apero manual trigger
+## APERO manual trigger
 
 Current procedure:
 
@@ -58,28 +124,13 @@ where:
 
 For `{apero conda env}` and `{apero profile source}` see [APERO setup for NIRPS](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#apero-setup) or [APERO setup for SPIROU](https://github.com/njcuk9999/apero-drs/wiki/spirou-general#apero-setup)
 
+Note the default yaml selects `online_run.ini` as the `apero_processing` controller file.
+
+Use `apero_go.py --run` to display the path to the apero run directory.
+
+Note the online_run.ini assumes reference calibrations have been run already. If running from a blank reduction complete_run.ini should be used instead.
+Note that the number of cores `apero_processing` uses is set in these run.ini and may need to be changed.
+Note that online_run.ini is now a default run.ini file and needs to be created if it does not exist.
+
 ***
 
-
-## APERO Astrometrics
-
-Full documentation [here](http://apero.exoplanets.ca/auto/tool_definitions/default/rdefinition_ASTROM.html)
-
-Quick guide:
-
-Single object:
-```
->> {apero conda env}
->> {apero profile source}
->> apero_astrometrics.py {OBJECT NAME}
-```
-
-Multiple objects:
-```
->> conda activate {apero conda env}
->> {apero profile source}
->> apero_astrometrics.py {OBJECT NAME 1},{OBJECT NAME 2},{OBJECT NAME3}
-```
-
-
-For `{apero conda env}` and `{apero profile source}` see [APERO setup for NIRPS](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#apero-setup) or [APERO setup for SPIROU](https://github.com/njcuk9999/apero-drs/wiki/spirou-general#apero-setup)
