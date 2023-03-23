@@ -6,6 +6,8 @@
 4) [Github](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#github)
 5) [Python](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#python)
 6) [APERO setup](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#apero-setup)
+    - [NIRPS HA](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#nirps-ha)
+    - [NIRPS HE](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#nirps-he)
 
 <br/><br/>
 <br/><br/>
