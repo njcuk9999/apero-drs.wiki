@@ -124,6 +124,7 @@ Current procedure:
 - LBL [not functional yet]
   - requires matching templates to objects
 
+To run the manual trigger do the following:
     ```
     >> {apero conda env}
     >> cd {local dir}
