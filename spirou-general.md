@@ -7,7 +7,10 @@
 5) [Python](https://github.com/njcuk9999/apero-drs/wiki/spirou-general#python)
 6) [APERO setup](https://github.com/njcuk9999/apero-drs/wiki/spirou-general#apero-setup)
 
----
+<br/><br/>
+<br/><br/>
+
+***
 
 
 ## Login details
@@ -28,7 +31,11 @@ Password: Ask Neil, Etienne, Frederique, Charles, Thomas
 
 
 
----
+<br/><br/>
+<br/><br/>
+
+***
+
 
 
 ## Github
@@ -40,7 +47,10 @@ If possible please do not change the code in the `/cosmos99` directories directo
 Instead, correct the code locally, commit to GitHub and checkout / pull on `/cosmos99`
 
 
----
+<br/><br/>
+<br/><br/>
+
+***
 
 
 ## Python
@@ -61,7 +71,11 @@ Please do not install any packages to the base conda environment.
 
 
 
----
+<br/><br/>
+<br/><br/>
+
+***
+
 
 ## APERO setup
 
