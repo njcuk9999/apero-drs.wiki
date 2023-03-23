@@ -1,7 +1,7 @@
 # NIRPS General documentation
 
 1) [File structure](https://github.com/njcuk9999/apero-drs/wiki/file-structure#nirps-group-nirps)
-2) [Additional tools](https://github.com/njcuk9999/apero-drs/wiki/additional-tools)
+2) [Tools](https://github.com/njcuk9999/apero-drs/wiki/apero-tools)
 3) [Login details](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#login-details)
 4) [Github](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#github)
 5) [Python](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#python)
