@@ -12,6 +12,10 @@ last update: 2023-03-23
    - [APERO reduction interface](https://github.com/njcuk9999/apero-drs/wiki/additional-tools#apero-reduction-interface-ari)
    - [APERO manual trigger](https://github.com/njcuk9999/apero-drs/wiki/additional-tools#apero-manual-trigger)
 
+
+<br/><br/>
+<br/><br/>
+
 ***
 
 ## APERO
@@ -24,7 +28,11 @@ All APERO tools require to be in a conda environment setup for APERO and having 
 
 For `{apero conda env}` and `{apero profile source}` see [APERO setup for NIRPS](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#apero-setup) or [APERO setup for SPIROU](https://github.com/njcuk9999/apero-drs/wiki/spirou-general#apero-setup)
 
+<br/><br/>
+<br/><br/>
+
 ***
+
 
 ### APERO go
 
@@ -43,7 +51,11 @@ This will should the reduced directory.
 The `apero_get.py` tool will copy (or symlink) files using the APERO database to a location of your choosing
 
 
+<br/><br/>
+<br/><br/>
+
 ***
+
 
 ### APERO Astrometrics
 
@@ -68,13 +80,21 @@ Multiple objects:
 
 For `{apero conda env}` and `{apero profile source}` see [APERO setup for NIRPS](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#apero-setup) or [APERO setup for SPIROU](https://github.com/njcuk9999/apero-drs/wiki/spirou-general#apero-setup)
 
+<br/><br/>
+<br/><br/>
+
 ***
+
 
 ## APERO utils
 
 This is a separate github repository for "additional tools" (and a code dump for other scripts related to APERO).
 
+<br/><br/>
+<br/><br/>
+
 ***
+
 
 
 ### APERO reduction interface (ARI)
@@ -103,7 +123,11 @@ other profiles which you do not wish to update now
 
 For `{apero conda env}` and `{apero profile source}` see [APERO setup for NIRPS](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#apero-setup) or [APERO setup for SPIROU](https://github.com/njcuk9999/apero-drs/wiki/spirou-general#apero-setup)
 
+<br/><br/>
+<br/><br/>
+
 ***
+
 
 ## APERO manual trigger
 
@@ -150,5 +174,9 @@ Note the online_run.ini assumes reference calibrations have been run already. If
 Note that the number of cores `apero_processing` uses is set in these run.ini and may need to be changed.
 Note that online_run.ini is now a default run.ini file and needs to be created if it does not exist.
 
+<br/><br/>
+<br/><br/>
+
 ***
+
 
