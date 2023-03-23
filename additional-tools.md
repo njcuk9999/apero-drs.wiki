@@ -89,11 +89,10 @@ The {local dir} for the python code can be found here:
 
 To run the code (to update the website) do the following:
 
-    ```
     >> {apero conda env}
     >> cd {local dir}
     >> python simple_ari.py {profile name}.yaml
-    ```
+
 
 where:
 
@@ -127,11 +126,10 @@ Current procedure:
 
 To run the manual trigger do the following:
 
-    ```
     >> {apero conda env}
     >> cd {local dir}
     >> python manual_trigger.py {profile name}.yaml --obsdir={obs dirs}
-    ```
+
 
 where:
 
