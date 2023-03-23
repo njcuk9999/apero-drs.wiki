@@ -88,6 +88,7 @@ The {local dir} for the python code can be found here:
 - `/cosmos99/nirps/apero-bin/apero-utils/general/apero_reduction_interface`
 
 To run the code (to update the website) do the following:
+
     ```
     >> {apero conda env}
     >> cd {local dir}
@@ -125,6 +126,7 @@ Current procedure:
   - requires matching templates to objects
 
 To run the manual trigger do the following:
+
     ```
     >> {apero conda env}
     >> cd {local dir}
