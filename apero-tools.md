@@ -107,6 +107,7 @@ For `{apero conda env}` and `{apero profile source}` see [APERO setup for NIRPS]
 ## APERO utils
 
 This is a separate github repository for "additional tools" (and a code dump for other scripts related to APERO).
+The github repository can be found here: https://github.com/njcuk9999/apero-utils
 
 <br/><br/>
 <br/><br/>
