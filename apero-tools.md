@@ -35,11 +35,14 @@ For `{apero conda env}` and `{apero profile source}` see [APERO setup for NIRPS]
 
 The `apero_go.py` tool will tell you where the various directories are (i.e. the logs, the pre-processed data, the reduced data, the run directory)
 Use as follows:
+
 These can be found by running:
 
-   >> {apero conda env}
-   >> {apero profile source}
-   >> apero_go.py --red
+```
+>> {apero conda env}
+>> {apero profile source}
+>> apero_go.py --red
+```
 
 This will show the reduced directory.
 A full explanation can be found [here](http://apero.exoplanets.ca/auto/tool_definitions/default/rdefinition_GO.html)
@@ -56,10 +59,11 @@ The `apero_get.py` tool will copy (or symlink) files using the APERO database to
 
 To run:
 
-   >> {apero conda env}
-   >> {apero profile source}
-   >> apero_get.py --outtypes EXT_E2DS_FF,TELLU_OBJ,TELLU_RECON --fibers=AB --outpath=/home/test/apero-files/ --objnames=Gl699
-
+```
+>> {apero conda env}
+>> {apero profile source}
+>> apero_get.py --outtypes EXT_E2DS_FF,TELLU_OBJ,TELLU_RECON --fibers=AB --outpath=/home/test/apero-files/ --objnames=Gl699
+```
 
 A full explanation and plenty of examples can be found [here](http://apero.exoplanets.ca/auto/tool_definitions/default/rdefinition_GET.html)
 
