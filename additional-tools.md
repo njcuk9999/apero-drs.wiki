@@ -79,10 +79,17 @@ This is a separate github repository for "additional tools" (and a code dump for
 
 ### APERO reduction interface (ARI)
 
+This is a first attempt at displaying the APERO database information on a html page so that people can see the status of various reductions in Montreal.
+
 URL to visit page: http://apero.exoplanets.ca/ari/
 
+The {local dir} for the python code can be found here: 
+- `/cosmos99/spirou/apero-bin/apero-utils/general/apero_reduction_interface`
+- `/cosmos99/nirps/apero-bin/apero-utils/general/apero_reduction_interface`
+
+To run the code (to update the website) do the following:
     >> {apero conda env}
-    >> cd /cosmos99/spirou/apero-bin/apero-utils/general/apero_reduction_interface
+    >> cd {local dir}
     >> python simple_ari.py {profile name}.yaml
 
 where:
@@ -98,6 +105,13 @@ For `{apero conda env}` and `{apero profile source}` see [APERO setup for NIRPS]
 
 ## APERO manual trigger
 
+The APERO manual trigger is meant as a short term solution to an automated trigger. It is meant to combine several steps (many mentioned above) to allow data redution with "one command".
+
+The {local dir} for the python code can be found here: 
+- `/cosmos99/spirou/apero-bin/apero-utils/nirps/manual_trigger`
+- `/cosmos99/nirps/apero-bin/apero-utils/nirps/manual_trigger`
+and the files are available on [github](https://github.com/njcuk9999/apero-utils/tree/master/nirps/manual_trigger)
+
 Current procedure:
 
 - make sym links
@@ -110,7 +124,7 @@ Current procedure:
 
 
     >> {apero conda env}
-    >> cd /cosmos99/spirou/apero-bin/apero-utils/nirps/manual_trigger
+    >> cd {local dir}
     >> python manual_trigger.py {profile name}.yaml --obsdir={obs dirs}
 
 where:
