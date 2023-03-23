@@ -1,8 +1,5 @@
 # Additional tools
 
-author: Neil Cook
-last update: 2023-03-23
-
 - [APERO](https://github.com/njcuk9999/apero-drs/wiki/additional-tools#apero)
    - [APERO go](https://github.com/njcuk9999/apero-drs/wiki/additional-tools#apero-go)
    - [APERO get](https://github.com/njcuk9999/apero-drs/wiki/additional-tools#apero-get)
