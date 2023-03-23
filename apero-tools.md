@@ -75,6 +75,8 @@ A full explanation and plenty of examples can be found [here](http://apero.exopl
 
 ### APERO Astrometrics
 
+The APERO astrometrics recipe allows one to add an object or a set of objects to the astrometrics database (pending list) - to allow APERO to get the best possible coordinates, proper motions and parallax as possible.
+
 Full documentation [here](http://apero.exoplanets.ca/auto/tool_definitions/default/rdefinition_ASTROM.html)
 
 Quick guide:
