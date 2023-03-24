@@ -82,7 +82,7 @@ This is the current profiles to use on maestria or rali for nirps
 
 Login to account:
 ```
->> ssh -XY nirps-client@maestira
+>> ssh -XY nirps-client@maestria
 ```
 {apero conda env} steps:
 ```
