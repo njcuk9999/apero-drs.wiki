@@ -8,6 +8,8 @@
 6) [APERO setup](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#apero-setup)
     - [NIRPS HA](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#nirps-ha)
     - [NIRPS HE](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#nirps-he)
+7) [APERO data demos](https://github.com/njcuk9999/apero_demo)
+
 
 <br/><br/>
 <br/><br/>
