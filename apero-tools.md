@@ -3,7 +3,7 @@
 - [APERO](https://github.com/njcuk9999/apero-drs/wiki/additional-tools#apero)
    - [APERO go](https://github.com/njcuk9999/apero-drs/wiki/additional-tools#apero-go)
    - [APERO get](https://github.com/njcuk9999/apero-drs/wiki/additional-tools#apero-get)
-   - [APERO astrometrics](https://github.com/njcuk9999/apero-drs/wiki/additional-tools#apero-astrometrics)
+   - [APERO astrometrics](https://github.com/njcuk9999/apero-drs/wiki/apero-tools#apero-astrometrics)
 
 - [APERO utils](https://github.com/njcuk9999/apero-drs/wiki/additional-tools#apero-utils)
    - [APERO reduction interface](https://github.com/njcuk9999/apero-drs/wiki/additional-tools#apero-reduction-interface-ari)
