@@ -98,6 +98,32 @@ Multiple objects:
 
 For `{apero conda env}` and `{apero profile source}` see [APERO setup for NIRPS](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#apero-setup) or [APERO setup for SPIROU](https://github.com/njcuk9999/apero-drs/wiki/spirou-general#apero-setup)
 
+
+Notes:
+- A list of objects to be added is here: https://docs.google.com/spreadsheets/d/1h3bTwiY1jg1Ic6Fq3HA1zefULLw_27nBDQFoIFeKHH8/edit#gid=0
+    - add an "x" when the object is done
+    - The main name (Modify main object name) should be column F (without parenthesis) 
+- Object names with white spaces need to be surrounded by speech marks (you'll get an error if you don't do this)
+    - e.g. "LP 938-71"
+- When thinking about naming and aliases
+      - APERO turns any white space and punctuation (except - and +) to "_"
+      - APERO turns "-" to "M"  and "+" to "P"
+      - e.g. TOI-422 would go to TOIM422 and maybe TOI442 is better
+      - e.g. K2-999 would go to K2M999  and maybe K2_999 is better
+- Some objects are not in SIMBAD (i.e. TOI objects) therefore you need to use a 2MASS or Gaia name
+      - Gaia is better
+      - For these objects, you will want to "Modify main object name" back to TOIXXX  and add some aliases so that most forms of TOIXXX are covered
+           - e.g.  TOIXXX, TOI-XXXX, TOI XXX
+- Add Teff to as many objects as possible
+    - e.g. from SIMBAD
+          - Identifier query --> Output options --> Measurements --> fe/h and "all measurements"
+          - Identifier query --> "{OBJECT NAME}" --> Collections of Measurements --> display all measurements 
+          - Be careful! The latest one may not be the best one! (One of the newer ones closest to the mean?)
+    - As a backup back (worst case) use a main sequence based on spectral type (and say something like "Main sequence estimate Spt=M4" as a reference)
+- If you make a mistake please add a comment in this document on the row that was added
+    - https://docs.google.com/spreadsheets/d/1dOogfEwC7wAagjVFdouB1Y1JdF9Eva4uDW6CTZ8x2FM/edit?usp=sharing
+
+
 <br/><br/>
 <br/><br/>
 
