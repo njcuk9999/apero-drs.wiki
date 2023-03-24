@@ -122,7 +122,7 @@ Notes:
     - As a backup back (worst case) use a main sequence based on spectral type (and say something like "Main sequence estimate Spt=M4" as a reference)
 - If you make a mistake please add a comment in this document on the row that was added
     - https://docs.google.com/spreadsheets/d/1dOogfEwC7wAagjVFdouB1Y1JdF9Eva4uDW6CTZ8x2FM/edit?usp=sharing
-
+    - Can also look at this google sheet for naming examples etc
 
 <br/><br/>
 <br/><br/>
