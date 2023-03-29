@@ -39,7 +39,7 @@ Contact neil.cook@umontreal.ca for more info.
 - ds9                    `/cosmos99/spirou/bin/ds9`
 
 
-where `{profile}` is the apero profile (see here)[https://github.com/njcuk9999/apero-drs/wiki/spirou-general#apero-setup]
+where `{profile}` is the apero profile [see here](https://github.com/njcuk9999/apero-drs/wiki/spirou-general#apero-setup)
 
 
 ### NIRPS (group "nirps")
@@ -66,4 +66,4 @@ where `{profile}` is the apero profile (see here)[https://github.com/njcuk9999/a
 - geneva data:           `/cosmos99/nirps/geneva-data ` <---- `/nirps_raw/nirps/geneva-data`
 
 
-where `{profile}` is the apero profile (see here)[https://github.com/njcuk9999/apero-drs/wiki/nirps-general#apero-setup]
+where `{profile}` is the apero profile [see here](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#apero-setup)
