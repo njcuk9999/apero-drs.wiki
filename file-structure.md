@@ -27,6 +27,7 @@ Contact neil.cook@umontreal.ca for more info.
 - apero profiles:        `/cosmos99/spirou/apero-settings/`
 - apero drs git dir:     `/cosmos99/spirou/apero-bin/apero-drs-stable/`
 - apero utils git dir:   `/cosmos99/spirou/apero-bin/apero-utils/`
+- reduced obj dir:       `/cosmos99/spirou/apero-data/{profile}/objects`
 - lbl git dir:           `/cosmos99/spirou/apero-bin/lbl/`
 - lbl data dir:          `/cosmos99/spirou/lbl-data/`
 - home dir:              `/cosmos99/spirou/home/`
@@ -38,18 +39,21 @@ Contact neil.cook@umontreal.ca for more info.
 - ds9                    `/cosmos99/spirou/bin/ds9`
 
 
+where `{profile}` is the apero profile (see here)[https://github.com/njcuk9999/apero-drs/wiki/spirou-general#apero-setup]
+
 
 ### NIRPS (group "nirps")
 
 
 - raw ha data:            `/nirps_raw/nirps/raw-data/nirps_ha/`
-						`/nirps_raw/nirps/raw-data/helios_ha/`
+			  `/nirps_raw/nirps/raw-data/helios_ha/`
 - raw he data:            `/nirps_raw/nirps/raw-data/nirps_he/`
-					    `/nirps_raw/nirps/raw-data/helios_he/`
+			  `/nirps_raw/nirps/raw-data/helios_he/`
 - apero reduced data:    `/cosmos99/nirps/apero-data/`
 - apero profiles:        `/cosmos99/nirps/apero-settings/`
 - apero drs git dir:     `/cosmos99/nirps/apero-bin/apero-drs-stable/`
 - apero utils git dir:   `/cosmos99/nirps/apero-bin/apero-utils/`
+- reduced obj dir:       `/cosmos99/nirps/apero-data/{profile}/objects`
 - lbl git dir:           `/cosmos99/nirps/apero-bin/lbl/`
 - lbl data dir:          `/cosmos99/nirps/lbl-data/`
 - home dir:              `/cosmos99/nirps/home/`
@@ -61,3 +65,5 @@ Contact neil.cook@umontreal.ca for more info.
 - ds9                    `/cosmos99/nirps/bin/ds9`
 - geneva data:           `/cosmos99/nirps/geneva-data ` <---- `/nirps_raw/nirps/geneva-data`
 
+
+where `{profile}` is the apero profile (see here)[https://github.com/njcuk9999/apero-drs/wiki/nirps-general#apero-setup]
