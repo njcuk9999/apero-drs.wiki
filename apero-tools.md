@@ -1,13 +1,17 @@
 # Additional tools
 
-- [APERO](https://github.com/njcuk9999/apero-drs/wiki/additional-tools#apero)
-   - [APERO go](https://github.com/njcuk9999/apero-drs/wiki/additional-tools#apero-go)
-   - [APERO get](https://github.com/njcuk9999/apero-drs/wiki/additional-tools#apero-get)
+- [APERO](https://github.com/njcuk9999/apero-drs/wiki/apero-tools#apero)
+   - [APERO go](https://github.com/njcuk9999/apero-drs/wiki/apero-tools#apero-go)
+   - [APERO get](https://github.com/njcuk9999/apero-drs/wiki/apero-tools#apero-get)
    - [APERO astrometrics](https://github.com/njcuk9999/apero-drs/wiki/apero-tools#apero-astrometrics)
 
-- [APERO utils](https://github.com/njcuk9999/apero-drs/wiki/additional-tools#apero-utils)
-   - [APERO reduction interface](https://github.com/njcuk9999/apero-drs/wiki/additional-tools#apero-reduction-interface-ari)
-   - [APERO manual trigger](https://github.com/njcuk9999/apero-drs/wiki/additional-tools#apero-manual-trigger)
+- [APERO utils](https://github.com/njcuk9999/apero-drs/wiki/apero-tools#apero-utils)
+   - [APERO reduction interface](https://github.com/njcuk9999/apero-drs/wiki/apero-tools#apero-reduction-interface-ari)
+   - [APERO manual trigger](https://github.com/njcuk9999/apero-drs/wiki/apero-tools#apero-manual-trigger)
+
+- [LBL](https://github.com/njcuk9999/apero-drs/wiki/apero-tools#lbl)
+   - [SPIROU Example]
+   - [NIRPS Example]
 
 
 <br/><br/>
@@ -224,4 +228,15 @@ Note that online_run.ini is now a default run.ini file and needs to be created i
 
 ***
 
+## LBL
+
+### SPIRou examples
+
+### NIRPS examples
+
+
+<br/><br/>
+<br/><br/>
+
+***
 
