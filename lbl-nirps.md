@@ -34,3 +34,6 @@ Note that in the warp files for APERO data on spirou-client@{host}:
 - DATA_DIR = '/cosmos99/nirps/lbl-data/{apero profile}'
 
 again where you must replace {apero profile} with the correct apero profile
+
+
+For `{apero profile}` see [APERO setup for NIRPS](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#apero-setup)
