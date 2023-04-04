@@ -1,7 +1,7 @@
 # SPIROU General documentation
 
 1) [File structure](https://github.com/njcuk9999/apero-drs/wiki/file-structure#spirou--group-spirou) - The UdeM file structure
-2) [Tools](https://github.com/njcuk9999/apero-drs/wiki/apero-tools) - Tools (apero_get, apero_astrometrics, lbl etc)
+2) [Tools](https://github.com/njcuk9999/apero-drs/wiki/apero-tools) - Instructions on using tools (apero_get, apero_astrometrics, lbl etc)
 3) [Login details](https://github.com/njcuk9999/apero-drs/wiki/spirou-general#login-details) - Login to UdeM machines
 4) [Github](https://github.com/njcuk9999/apero-drs/wiki/spirou-general#github) - Github instructions
 5) [Python](https://github.com/njcuk9999/apero-drs/wiki/spirou-general#python) - python instruments
