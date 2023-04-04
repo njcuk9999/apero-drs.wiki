@@ -35,3 +35,8 @@ Note that in the warp files for APERO data on spirou-client@{host}:
 
 again where you must replace {apero profile} with the correct apero profile
 
+<br><br>
+
+---
+
+For `{apero profile}` see [APERO setup for SPIROU](https://github.com/njcuk9999/apero-drs/wiki/spirou-general#apero-setup)
