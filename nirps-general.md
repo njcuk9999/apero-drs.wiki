@@ -1,14 +1,14 @@
 # NIRPS General documentation
 
-1) [File structure](https://github.com/njcuk9999/apero-drs/wiki/file-structure#nirps-group-nirps)
-2) [Tools](https://github.com/njcuk9999/apero-drs/wiki/apero-tools)
-3) [Login details](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#login-details)
-4) [Github](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#github)
-5) [Python](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#python)
-6) [APERO setup](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#apero-setup)
+1) [File structure](https://github.com/njcuk9999/apero-drs/wiki/file-structure#nirps-group-nirps) - The UdeM file structure
+2) [Tools](https://github.com/njcuk9999/apero-drs/wiki/apero-tools) - Tools (apero_get, apero_astrometrics, lbl etc)
+3) [Login details](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#login-details) - Login to UdeM machines
+4) [Github](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#github) - Github instructions
+5) [Python](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#python) - python instruments
+6) [APERO setup](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#apero-setup) - The current setup and profiles for APERO
     - [NIRPS HA](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#nirps-ha)
     - [NIRPS HE](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#nirps-he)
-7) [APERO data demos](https://github.com/njcuk9999/apero_demo)
+7) [APERO data demos](https://github.com/njcuk9999/apero_demo) - Some demonstrations for understand APERO reduced data.
 
 
 <br/><br/>
