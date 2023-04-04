@@ -230,7 +230,10 @@ Note that online_run.ini is now a default run.ini file and needs to be created i
 
 ## LBL
 
-The simpliest way to use LBL is with the wrapper scripts
+The line by line method is a way to produce radial velocities for extracted echelle spectrograph observations.
+More information can be found on the [lbl website](https://lbl.exoplanets.ca/) and the [lbl github](https://github.com/njcuk9999/lbl)
+
+The simplest way to use LBL is with the wrapper scripts
 
 To run the code do the following:
 
