@@ -230,10 +230,25 @@ Note that online_run.ini is now a default run.ini file and needs to be created i
 
 ## LBL
 
+The simpliest way to use LBL is with the wrapper scripts
+
+To run the code do the following:
+
+    >> conda deactivate   // (x 5)
+    >> conda activate lbl-env
+    >> cd {local dir}
+    >> python {wrap script}
+
 ### SPIRou examples
+
+SPIRou specific instructions can be found [here](https://github.com/njcuk9999/apero-drs/wiki/lbl-spirou)
+this includes the `{local dir}` and `{wrap script}` for SPIRou.
+
 
 ### NIRPS examples
 
+NIRPS specific instructions can be found [here](https://github.com/njcuk9999/apero-drs/wiki/lbl-nirps)
+this includes the `{local dir}` and `{wrap script}` for NIRPS_HA and NIRPS_HE.
 
 <br/><br/>
 <br/><br/>
