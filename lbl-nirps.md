@@ -25,8 +25,7 @@ Inside the {local dir} you will find:
 
 - obj_list.csv      // List of valid objects and their Teff values
 - obj_list.py       // This updates obj_list.csv
-- wrap_custom.py    // Use this to run a single object through LBL
-- wrap_full.py      // Use this to run all objects through LBL (may require running obj_list.py to update obj_list.csv first)
+- wrap scripts      // See below
 
 Note that in the wrap files for APERO data on spirou-client@{host}:
 - INSTRUMENT = 'NIRPS'
@@ -34,6 +33,12 @@ Note that in the wrap files for APERO data on spirou-client@{host}:
 - DATA_DIR = '/cosmos99/nirps/lbl-data/{apero profile}'
 
 again where you must replace {apero profile} with the correct apero profile
+
+## Current wrap scripts
+
+- wrap_custom.py    // Use this to run a single object through LBL
+- wrap_full.py      // Use this to run all objects through LBL (may require running obj_list.py to update obj_list.csv first)
+
 
 <br><br>
 
