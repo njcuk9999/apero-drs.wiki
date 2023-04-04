@@ -10,8 +10,8 @@
    - [APERO manual trigger](https://github.com/njcuk9999/apero-drs/wiki/apero-tools#apero-manual-trigger)
 
 - [LBL](https://github.com/njcuk9999/apero-drs/wiki/apero-tools#lbl)
-   - [SPIROU Example]
-   - [NIRPS Example]
+   - [SPIROU Example](https://github.com/njcuk9999/apero-drs/wiki/lbl-spirou)
+   - [NIRPS Example](https://github.com/njcuk9999/apero-drs/wiki/lbl-nirps)
 
 
 <br/><br/>
