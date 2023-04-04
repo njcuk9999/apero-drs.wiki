@@ -28,7 +28,7 @@ Inside the {local dir} you will find:
 - wrap_custom.py    // Use this to run a single object through LBL
 - wrap_full.py      // Use this to run all objects through LBL (may require running obj_list.py to update obj_list.csv first)
 
-Note that in the warp files for APERO data on spirou-client@{host}:
+Note that in the wrap files for APERO data on spirou-client@{host}:
 - INSTRUMENT = 'SPIROU'
 - DATA_SOURCE = 'APERO'
 - DATA_DIR = '/cosmos99/spirou/lbl-data/{apero profile}'
