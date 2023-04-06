@@ -223,6 +223,21 @@ Note the online_run.ini assumes reference calibrations have been run already. If
 Note that the number of cores `apero_processing` uses is set in these run.ini and may need to be changed.
 Note that online_run.ini is now a default run.ini file and needs to be created if it does not exist.
 
+
+### Profile names
+
+Currently there are a few profiles that can be run these are explained here:
+
+- `{instrument}_profile_online_refcals.yaml`   // run once when starting online reduction for the first time (resets all data in online dir)
+- `{instrument}_profile_online.yaml`           // run every time you want to reduce with the online profile
+- `{instrument}_profile_offline`               // run once when you want to reduce the full data set (resets all data in offline dir)
+
+Where {instrument} is one of the following:
+- `spirou`
+- `nirps_ha`
+- `nirps_he`
+
+
 <br/><br/>
 <br/><br/>
 
