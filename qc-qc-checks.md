@@ -11,6 +11,7 @@
     - Code to check ESO archive (independent of Thomas code) to see if we have everything on disk
 
 - Data checks
+   - check pixel shifts (corrected in pp) - may not be seen in  NIRPS (but seen in SPIRou)
    - consistency of pointing vs coordinates  (pp)
    - check APERO qc varying with time
    - fraction of NaNs in e2ds (not tcorr)
