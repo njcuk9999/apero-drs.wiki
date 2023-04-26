@@ -14,3 +14,4 @@
 - Other
     - Derive theoretical model for each hot star 
     - plot extracted and telluric corrected - does it make sense?
+    - plot time series 2D plot (exposure vs pixels)
