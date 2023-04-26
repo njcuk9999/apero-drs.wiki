@@ -10,32 +10,35 @@
     - RAW vs PP vs Extracted vs Telluric
     - Code to check ESO archive (independent of Thomas code) to see if we have everything on disk
         -  Note: There is a rewrite of the ESO interface in astroquery that might be merged soon: https://github.com/astropy/astroquery/pull/2681. In the meantime I think the old version still works. For now I'm using my own PyVO-based wrapper https://github.com/vandalt/nirps-download, mostly copied from ESO examples.
+       - [Assignee: Yuri]
+       - [Contact: Thomas]
+
 
 
 - Data checks
    - 1 check pixel shifts (corrected in pp) - may not be seen in  NIRPS (but seen in SPIRou)
-       - [Assignee: ?]
+       - [Assignee: Frédéric]
        - [Contact: Etienne]
    - 2 consistency of pointing vs coordinates  (pp)
-       - [Assignee: ?]
+       - [Assignee: Yuri]
        - [Contact: Etienne]
    - 1 check APERO qc varying with time
-       - [Assignee: ?]
+       - [Assignee: Frédéric]
        - [Contact: Neil]
    - 1 fraction of NaNs in e2ds (not tcorr)
-       - [Assignee: ?]
+       - [Assignee: Yuri]
        - [Contact: Etienne]
    - 1 fraction of NaNS in pp image
-       - [Assignee: ?]
+       - [Assignee: Yuri]
        - [Contact: Etienne]
    - 1 check if raw flats are saturated at peak (extension NINT)
-       - [Assignee: ?]
+       - [Assignee: Frédéric]
        - [Contact: Etienne]
    - 2 check if raw FP are saturated at peak (extension NINT)
-       - [Assignee: ?]
+       - [Assignee: Frédéric]
        - [Contact: Etienne]
    - 2 check if hot stars are saturated at peak (extension NINT)
-       - [Assignee: ?]
+       - [Assignee: Frédéric]
        - [Contact: Etienne]
    - 3 wave sol:
        - time series of cavity width 
