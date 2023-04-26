@@ -13,18 +13,18 @@
 
 
 - Data checks
-   - check pixel shifts (corrected in pp) - may not be seen in  NIRPS (but seen in SPIRou)
-   - consistency of pointing vs coordinates  (pp)
-   - check APERO qc varying with time
-   - fraction of NaNs in e2ds (not tcorr)
-   - fraction of NaNS in pp image
-   - check if raw flats are saturated at peak (extension NINT)
-   - check if raw FP are saturated at peak (extension NINT)
-   - check if hot stars are saturated at peak (extension NINT)
-   - wave sol:
+   1 check pixel shifts (corrected in pp) - may not be seen in  NIRPS (but seen in SPIRou)
+   2 consistency of pointing vs coordinates  (pp)
+   1 check APERO qc varying with time
+   1 fraction of NaNs in e2ds (not tcorr)
+   1 fraction of NaNS in pp image
+   1 check if raw flats are saturated at peak (extension NINT)
+   2 check if raw FP are saturated at peak (extension NINT)
+   2 check if hot stars are saturated at peak (extension NINT)
+   3 wave sol:
        - time series of cavity width 
-   - check there is no outlier in shape A,B,C,D,dx,dy matrix
-   - plot the sqrt(determinant(of ABCD matrix)) ... change in detector platescale
+   3 check there is no outlier in shape A,B,C,D,dx,dy matrix
+   3 plot the sqrt(determinant(of ABCD matrix)) ... change in detector platescale
    
 
 
