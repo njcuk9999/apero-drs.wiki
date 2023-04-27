@@ -4,6 +4,8 @@
 
 - apero_astrometrics (WP1)
     - check with apero_precheck and update for next semester (monthly)
+        - [Assignee: Everyone]
+        - [Contact: Neil]
 
 - Check the number of files at each step
     - Currently use ARI
