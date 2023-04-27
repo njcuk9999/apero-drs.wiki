@@ -27,6 +27,8 @@
         - [Assignee: ???]
         - [Contact: Etienne, Neil]
     - All WP1&2 targets have an LBL output
+        - [Assignee: ???]
+        - [Contact: Etienne, Neil]
     - Compare APERO CCF, APERO LBL, ESO CCF, ESO LBL
         - [Assignee: ???]
         - [Contact: Etienne, Neil]
