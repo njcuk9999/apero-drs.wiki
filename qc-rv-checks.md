@@ -2,6 +2,8 @@
 
 - apero_astrometrics (WP3)
     - check with apero_precheck and update for next semester (monthly)
+        - [Assignee: Everyone]
+        - [Contact: Neil]
 
 ## Brainstorm
 
