@@ -5,7 +5,8 @@
 
 - apero_astrometrics (WP2)
     - check with apero_precheck and update for next semester (monthly)
-        - [Assignee: Luc, Stefan]
+        - [Assignee: Everyone]
+        - [Contact: Neil]
 
 - Data checks
     - Check consistency airmass vs dry absorption
