@@ -8,16 +8,27 @@
 - Data checks
      - generate current up-to-date 1 plot per target full rv sequence
      - plot dv rms vs median uncertainties 
-     - report >>3 sigma outliers 
+        - [Assignee: ???]
+        - [Contact: Etienne, Neil]
+     - report >>3 sigma outliers
+        - [Assignee: ???]
+        - [Contact: Etienne, Neil]
      - plot BERV coverage vs RV rms
+        - [Assignee: ???]
+        - [Contact: Etienne, Neil]
      - plot BERV vs RV 
+        - [Assignee: ???]
+        - [Contact: Etienne, Neil]
 
 - Other
     - Find template "friends" for all objects
-         - save to google sheet for future use
-         - can be a list of objects per target
+        - save to google sheet for future use
+        - can be a list of objects per target
+        - [Assignee: ???]
+        - [Contact: Etienne, Neil]
     - All WP1&2 targets have an LBL output
     - Compare APERO CCF, APERO LBL, ESO CCF, ESO LBL
-
+        - [Assignee: ???]
+        - [Contact: Etienne, Neil]
 
 
