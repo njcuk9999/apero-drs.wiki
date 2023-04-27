@@ -10,10 +10,13 @@
 - Data checks
     - Check consistency airmass vs dry absorption
         - [Assignee: Stefan]
+        - [Contact: Etienne]
     - SNR vs point-to-point RMS of spectrum in J and H
         - [Assignee: Luc?, Stefan?]
+        - [Contact: Etienne]
     - find domains where we expect <0.01 transmission and check median flux (should be centered on 0)
         - [Assignee: Luc]
+        - [Contact: Etienne]
 - Other
     - Guide: How to open / read Geneva data 
         - [Assignee: Luc]
