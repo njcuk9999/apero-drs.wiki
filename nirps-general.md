@@ -91,9 +91,13 @@ Login to account:
 >> conda deactivate    // 5 times
 >> conda activate apero-env-07
 ```
-{apero profile source} steps:
+{apero profile source} steps (choose between online and offline reductions):
 ```
->> nirps_ha_07276
+>> nirps_ha_07276_online
+```
+or
+```
+>> nirps_ha_07276_offline
 ```
 
 ### NIRPS HE
@@ -107,7 +111,11 @@ Login to account:
 >> conda deactivate    // 5 times
 >> conda activate apero-env-07
 ```
-{apero profile source} steps:
+{apero profile source} steps (choose between online and offline reductions):
 ```
->> nirps_he_07276
+>> nirps_he_07276_online
+```
+or
+```
+>> nirps_he_07276_offline
 ```
