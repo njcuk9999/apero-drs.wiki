@@ -9,7 +9,7 @@
     - [NIRPS HA](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#nirps-ha)
     - [NIRPS HE](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#nirps-he)
 7) [APERO data demos](https://github.com/njcuk9999/apero_demo) - Some demonstrations for understanding APERO reduced data.
-
+8) [How do I get the data for an object?](https://github.com/njcuk9999/apero-drs/wiki/How-do-I-get-data)
 
 <br/><br/>
 <br/><br/>
