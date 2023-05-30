@@ -7,6 +7,9 @@ There are two ways to get data easily for a target.
 
 From either of these, you can find a path to a file or set of files. Then you need to [copy the data](https://github.com/njcuk9999/apero-drs/wiki/How-do-I-get-data#copying-your-data)
 
+Please note: Your object may be under another name. Please check [here](https://docs.google.com/spreadsheets/d/1dOogfEwC7wAagjVFdouB1Y1JdF9Eva4uDW6CTZ8x2FM/edit?usp=sharing), the name displayed in ARI will be the first column [OBJNAME]
+
+<br><br><br>
 
 ## Using the APERO reduction interface (ARI)
 
@@ -36,7 +39,7 @@ Note you will only find links to targets that pass quality control.
 
 You can use the links provided to [copy the data](https://github.com/njcuk9999/apero-drs/wiki/How-do-I-get-data#copying-your-data)
 
-
+<br><br><br>
 
 ## Navigating to the objects directory
 
@@ -57,6 +60,7 @@ Where the description will be "online", "offline" or something similar (like ful
 
 Once you have located the directory/file/files you wish to download you can [copy the data](https://github.com/njcuk9999/apero-drs/wiki/How-do-I-get-data#copying-your-data) note that the objects directory contains symlinks so you will have to use rsnyc with the `-L` or `--copy-links` argument to copy the real files.
 
+<br><br><br>
 
 ## Copying your data
 
