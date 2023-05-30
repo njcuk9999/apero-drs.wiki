@@ -11,6 +11,8 @@ Please note: Your object may be under another name. Please check [here](https://
 
 <br><br><br>
 
+---
+
 ## Using the APERO reduction interface (ARI)
 
 You can connect to ARI using the following links:
@@ -41,6 +43,8 @@ You can use the links provided to [copy the data](https://github.com/njcuk9999/a
 
 <br><br><br>
 
+---
+
 ## Navigating to the objects directory
 
 In addition to this, you can use a precompiled list of symlinks which put most reduced data into a single directory for each target.
@@ -61,6 +65,8 @@ Where the description will be "online", "offline" or something similar (like ful
 Once you have located the directory/file/files you wish to download you can [copy the data](https://github.com/njcuk9999/apero-drs/wiki/How-do-I-get-data#copying-your-data) note that the objects directory contains symlinks so you will have to use rsnyc with the `-L` or `--copy-links` argument to copy the real files.
 
 <br><br><br>
+
+---
 
 ## Copying your data
 
