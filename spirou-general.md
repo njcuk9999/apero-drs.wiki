@@ -7,6 +7,7 @@
 5) [Python](https://github.com/njcuk9999/apero-drs/wiki/spirou-general#python) - python instruments
 6) [APERO setup](https://github.com/njcuk9999/apero-drs/wiki/spirou-general#apero-setup) - The current setup and profiles for APERO
 7) [APERO data demos](https://github.com/njcuk9999/apero_demo) - Some demonstrations for understanding APERO reduced data.
+8) [How do I get the data for an object?](https://github.com/njcuk9999/apero-drs/wiki/How-do-I-get-data)
 
 <br/><br/>
 <br/><br/>
