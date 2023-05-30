@@ -84,3 +84,4 @@ If you believe you are allowed access to the `spirou-client` or `nirps-client` a
 
 Note: To copy make sure you don't just copy the symlinks use  `-L` or `--copy-links` argument to copy the real files.
 
+Note: Please do not remove any data, use any data you are not sure whether you have permission to use or run any codes on the `spirou-client` or `nirps-client` account without prior permission from Neil, Etienne, Charles, Thomas or Frederique.
