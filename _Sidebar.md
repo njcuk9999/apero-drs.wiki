@@ -16,3 +16,4 @@
       - [NIRPS ET](https://github.com/njcuk9999/spirou_py3/wiki/nirps-et)
       - [NIRPS RV](https://github.com/njcuk9999/spirou_py3/wiki/nirps-rv)
       - [NIRPS ARI](http://apero.exoplanets.ca/ari/nirps)
+      - [NIRPS Sharepoint](https://unigech.sharepoint.com/teams/NIRPS)
