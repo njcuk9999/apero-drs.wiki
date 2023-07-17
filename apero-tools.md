@@ -347,6 +347,7 @@ Note comments have to be added manually on a separate sheet (see the google shee
 Similarly to above:
 
     >> {apero conda env}
+    >> {apero profile source}
     >> apero_checks
     >> python apero_red_check.py {profile name}.yaml --obsdir={obs dir} --test={test name}
 
