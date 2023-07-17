@@ -258,6 +258,7 @@ Results of running this code will be sent to: https://docs.google.com/spreadshee
 To run the raw data checks do the following:
 
     >> {apero conda env}
+    >> {apero profile source}
     >> apero_checks
     >> python apero_raw_data_check.py {profile name}.yaml --obsdir={obs dir}
 
@@ -265,6 +266,7 @@ As a shortcut you can also use `--today` instead of `--obsdir={obs dir}` to run 
 e.g.
 
     >> {apero conda env}
+    >> {apero profile source}
     >> apero_checks
     >> python apero_raw_data_checks.py {profile name}.yaml --today
 
@@ -273,6 +275,7 @@ where:
 - `{profile name}` is one of the yamls in the `apero_checks` directory
 - `{obs dir}` is a single observation directory (e.g. 2023-01-01)
 - `{apero conda env}` see [APERO setup for NIRPS](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#apero-setup) or [APERO setup for SPIROU](https://github.com/njcuk9999/apero-drs/wiki/spirou-general#apero-setup)
+- `{apero profile source}` see [APERO setup for NIRPS](https://github.com/njcuk9999/apero-drs/wiki/nirps-general#apero-setup)
 
 Note one can leave off the `--obsdir={obs dir}` argument to get a prompt to run the tests for all nights (this will take longer).
 Note only one observation directory can exist and the most recent will be used all others will be disregarded.
@@ -283,6 +286,7 @@ Note comments have to be added manually on a separate sheet (see the google shee
 Similarly to above:
 
     >> {apero conda env}
+    >> {apero profile source}
     >> apero_checks
     >> python apero_raw_data_checks.py {profile name}.yaml --obsdir={obs dir} --test={test name}
 
