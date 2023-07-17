@@ -268,7 +268,7 @@ e.g.
     >> {apero conda env}
     >> {apero profile source}
     >> apero_checks
-    >> python apero_raw_data_checks.py {profile name}.yaml --today
+    >> python apero_raw_data_check.py {profile name}.yaml --today
 
 where:
 
@@ -288,7 +288,7 @@ Similarly to above:
     >> {apero conda env}
     >> {apero profile source}
     >> apero_checks
-    >> python apero_raw_data_checks.py {profile name}.yaml --obsdir={obs dir} --test={test name}
+    >> python apero_raw_data_check.py {profile name}.yaml --obsdir={obs dir} --test={test name}
 
 where:
 
