@@ -10,6 +10,7 @@
    - [APERO manual trigger](https://github.com/njcuk9999/apero-drs/wiki/apero-tools#apero-manual-trigger)
    - [APERO raw data checks](https://github.com/njcuk9999/apero-drs/wiki/apero-tools#apero-raw-data-checks)
    - [APERO red checks](https://github.com/njcuk9999/apero-drs/wiki/apero-tools#apero-red-checks)
+   - [APERO ARI list get](https://github.com/njcuk9999/apero-drs/wiki/apero-tools#apero-ari-list-get)
 
 - [LBL](https://github.com/njcuk9999/apero-drs/wiki/apero-tools#lbl)
    - [SPIROU Example](https://github.com/njcuk9999/apero-drs/wiki/lbl-spirou)
@@ -366,6 +367,31 @@ All new tests must be added as follows:
 
 
 
+
+<br/><br/>
+<br/><br/>
+
+***
+
+## APERO ARI list get
+
+Copy files for an ARI list or a directory of ARI lists into a directory and add to a tar (if requested).
+
+Currently, this is symbolically linked here:
+```
+cd /home/nirps-client/ARI_download
+```
+
+Use as follows:
+
+1. create a directory for the request (e.g. request_YYYY_MM_DD )
+2. make a "files" and a "lists" sub-directory i
+3. run `python ari_smart_download.py request_YYYY_MM_DD/files --dir request_YYYY_MM_DD/lists --tar=request_YY_MM_DD/request_YY_MM_DD.tar.gz`
+
+the lists just have to be the text file from ARI (as many as you like)
+it will create a tar that you can then put "somewhere" for someone to download
+
+you can also add a single file, or have a user input path manually, it's a very crude apero_get (faster than using apero_get if you have ARI list txt files to start with).
 
 <br/><br/>
 <br/><br/>
