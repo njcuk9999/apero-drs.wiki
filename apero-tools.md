@@ -6,7 +6,7 @@
    - [APERO astrometrics](https://github.com/njcuk9999/apero-drs/wiki/apero-tools#apero-astrometrics)
 
 - [APERO utils](https://github.com/njcuk9999/apero-drs/wiki/apero-tools#apero-utils)
-   - [APERO reduction interface](https://github.com/njcuk9999/apero-drs/wiki/apero-tools#apero-reduction-interface-ari)
+   - [APERO reduction interface (ARI)](https://github.com/njcuk9999/apero-drs/wiki/apero-tools#apero-reduction-interface-ari)
    - [APERO manual trigger](https://github.com/njcuk9999/apero-drs/wiki/apero-tools#apero-manual-trigger)
    - [APERO raw data checks](https://github.com/njcuk9999/apero-drs/wiki/apero-tools#apero-raw-data-checks)
    - [APERO red checks](https://github.com/njcuk9999/apero-drs/wiki/apero-tools#apero-red-checks)
