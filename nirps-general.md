@@ -95,11 +95,11 @@ Login to account:
 ```
 {apero profile source} steps (choose between online and offline reductions):
 ```
->> nirps_ha_07276_online
+>> nirps_ha_online
 ```
 or
 ```
->> nirps_ha_07276_offline
+>> nirps_ha_offline
 ```
 
 ### NIRPS HE
@@ -115,9 +115,9 @@ Login to account:
 ```
 {apero profile source} steps (choose between online and offline reductions):
 ```
->> nirps_he_07276_online
+>> nirps_he_online
 ```
 or
 ```
->> nirps_he_07276_offline
+>> nirps_he_offline
 ```
