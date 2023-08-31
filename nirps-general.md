@@ -12,6 +12,8 @@
 8) [How do I get the data for an object?](https://github.com/njcuk9999/apero-drs/wiki/How-do-I-get-data)
 9) [APERO Astrometric database](https://docs.google.com/spreadsheets/d/1dOogfEwC7wAagjVFdouB1Y1JdF9Eva4uDW6CTZ8x2FM/edit?usp=sharing) - Look here for an objects name
 10) [APERO Reject list](https://docs.google.com/spreadsheets/d/1gvMp1nHmEcKCUpxsTxkx-5m115mLuQIGHhxJCyVoZCM/edit#gid=1847598400) - Add objects here that need rejecting from APERO.
+11) [APERO checks]()
+
 
 <br/><br/>
 <br/><br/>
