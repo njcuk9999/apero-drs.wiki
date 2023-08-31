@@ -12,7 +12,7 @@
 8) [How do I get the data manually?](https://github.com/njcuk9999/apero-drs/wiki/How-do-I-get-data)
 9) [APERO Astrometric database](https://docs.google.com/spreadsheets/d/1dOogfEwC7wAagjVFdouB1Y1JdF9Eva4uDW6CTZ8x2FM/edit?usp=sharing) - Look here for an objects name
 10) [APERO Reject list](https://docs.google.com/spreadsheets/d/1gvMp1nHmEcKCUpxsTxkx-5m115mLuQIGHhxJCyVoZCM/edit#gid=1847598400) - Add objects here that need rejecting from APERO.
-11) [APERO reduction interface (NIRPS) - password protected](http://apero.exoplanets.ca/ari/nirps/) - Summary of APERO reductions for NRIPS (stats, plots and downloads)
+11) [APERO reduction interface (NIRPS) - password protected](http://apero.exoplanets.ca/ari/nirps/) - Summary of APERO reductions for NIRPS (stats, plots and downloads)
 12) [APERO checks](https://github.com/njcuk9999/apero-drs/wiki/APERO-Checks) - Online and offline reduction babysitting
 13) [APERO request form](https://docs.google.com/forms/d/e/1FAIpQLSev3v7EnHq2KyQyVWlDikA8-tDzMINYZA0SkYz93vAanpIdhA/viewform) - form to request APERO data from UdeM
 
