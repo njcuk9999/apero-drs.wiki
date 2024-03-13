@@ -15,7 +15,7 @@
 11) [APERO reduction interface (NIRPS) - password protected](http://apero.exoplanets.ca/ari/nirps/) - Summary of APERO reductions for NIRPS (stats, plots and downloads)
 12) [APERO checks](https://github.com/njcuk9999/apero-drs/wiki/APERO-Checks) - Online and offline reduction babysitting
 13) [APERO request form](https://docs.google.com/forms/d/e/1FAIpQLSev3v7EnHq2KyQyVWlDikA8-tDzMINYZA0SkYz93vAanpIdhA/viewform) - form to request APERO data from UdeM
-
+14) [UdeM NIRPS Meeting Notes](https://docs.google.com/document/d/1PuxsI05V2LVM9YyJnUVPvxfdsKNpxE_awTcPctX9S0k/edit?usp=sharing)
 
 <br/><br/>
 <br/><br/>
