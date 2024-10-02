@@ -260,14 +260,14 @@ To run the raw data checks do the following:
 
     >> {apero conda env}
     >> apero_checks
-    >> python apero_raw_data_check.py {profile name}.yaml --obsdir={obs dir}
+    >> python apero_raw_check.py {profile name}.yaml --obsdir={obs dir}
 
 As a shortcut you can also use `--today` instead of `--obsdir={obs dir}` to run the tests on the most recent observation directory (assuming observation directories are named in the format `YYYY-MM-DD`).
 e.g.
 
     >> {apero conda env}
     >> apero_checks
-    >> python apero_raw_data_check.py {profile name}.yaml --today
+    >> python apero_raw_check.py {profile name}.yaml --today
 
 where:
 
@@ -285,7 +285,7 @@ Similarly to above:
 
     >> {apero conda env}
     >> apero_checks
-    >> python apero_raw_data_check.py {profile name}.yaml --obsdir={obs dir} --test={test name}
+    >> python apero_raw_check.py {profile name}.yaml --obsdir={obs dir} --test={test name}
 
 where:
 
@@ -297,9 +297,9 @@ where:
 All new tests must be added as follows:
 
 1. make a branch from the developer branch of the apero_utils github: https://github.com/njcuk9999/apero-utils
-2. Make you test in the same format as those in `apero-utils/nirps/apero_raw_data_check/apero_raw_tests/tests`
-3. Copy your test into  `apero-utils/nirps/apero_raw_data_check/apero_raw_tests/tests` (make sure the test name is unique)
-4. Update the `__init__.py` file in the `apero-utils/nirps/apero_raw_data_check/apero_raw_tests/tests` directory
+2. Make you test in the same format as those in `apero-utils/nirps/apero_raw_check/apero_raw_tests/tests`
+3. Copy your test into  `apero-utils/nirps/apero_raw_check/apero_raw_tests/tests` (make sure the test name is unique)
+4. Update the `__init__.py` file in the `apero-utils/nirps/apero_raw_check/apero_raw_tests/tests` directory
 5. git push to github and create a pull request, you will get feedback/comments or your test will be approved
 6. Once your test is approved and you have verified it is in the master branch you must delete the branch you created for this test
 
@@ -358,9 +358,9 @@ where:
 All new tests must be added as follows:
 
 1. make a branch from the developer branch of the apero_utils github: https://github.com/njcuk9999/apero-utils
-2. Make you test in the same format as those in `apero-utils/nirps/apero_raw_data_check/apero_raw_tests/tests`
-3. Copy your test into  `apero-utils/nirps/apero_raw_data_check/apero_raw_tests/tests` (make sure the test name is unique)
-4. Update the `__init__.py` file in the `apero-utils/nirps/apero_raw_data_check/apero_raw_tests/tests` directory
+2. Make you test in the same format as those in `apero-utils/nirps/apero_raw_check/apero_raw_tests/tests`
+3. Copy your test into  `apero-utils/nirps/apero_raw_check/apero_raw_tests/tests` (make sure the test name is unique)
+4. Update the `__init__.py` file in the `apero-utils/nirps/apero_raw_check/apero_raw_tests/tests` directory
 5. git push to github and create a pull request, you will get feedback/comments or your test will be approved
 6. Once your test is approved and you have verified it is in the master branch you must delete the branch you created for this test
 
