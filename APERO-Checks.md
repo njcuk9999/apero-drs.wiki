@@ -13,7 +13,7 @@ The job of the "babysitter" is to make sure any flags (normally indicated by a "
 
 When you are responsible this week you need to:
 
-1. Read the PDF Instructions [here](https://udemontreal-my.sharepoint.com/:p:/g/personal/lison_malo_umontreal_ca/EUt0CJch9WdMkBZPbQyvhwsBd1Zy82dtCXk824j7ejYbVw?e=aAWQ7M)
+1. Read the PDF Instructions [here](https://udemontreal-my.sharepoint.com/:p:/g/personal/etienne_artigau_umontreal_ca/EThW-hd-45ZIiqbAMYtTVhUBitFfaRLRp_nlZ_N3nGmGYA?e=v0Mztu)
 
 2. Look at what you are responsible for: [here](https://docs.google.com/spreadsheets/d/1s116aabnMH0zJ5YbXrGBWIVP17lmYXl6tYzLteoSEAc/edit#gid=0)
 
